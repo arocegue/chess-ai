@@ -3,10 +3,111 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="static/css/style.css">
-    <title>Chess Game</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <script src="{{ url_for('static', filename='js/chess.js') }}" defer></script>
+    <title>Chess Game AI</title>
 </head>
 <body>
+    <header class="app-header">
+        <h1>
+            Chess AI
+        </h1>
+        <p>CPSC 481 - Artificial Intelligence</p>
+    </header>
+    <nav class="game-modes">
+        <button id="multiplayer-mode" class="active">Local Multiplayer</button>
+        <button id="ai-mode" disabled>Play Against AI</button>
+        <button id="analysis-mode">Analyze Position</button>
+    </nav>
+    <main class="game-container">
+        <section class="board-panel">
+            <div class="player-info" id="black-player">
+                <h2>Player 2</h2>
+                <p>Black</p>
+            </div>
+
+            <div id="chessboard"></div>
+
+            <div class="player-info" id="white-player">
+                <h2>Player 1</h2>
+                <p>White</p>
+            </div>
+
+            <div id="game-controls">
+                <h2>Game Controls</h2>
+    
+                <button id="reset-btn">New Game</button>
+                <button id="undo-btn">Undo Move</button>
+            </div>
+        </section>
+        <aside class="side-panel">
+            <section class="engine-settings">
+                <h2>Engine Settings</h2>
+                <div class="form-group">
+                    <label for="algorithm">Search Algorithm</label>
+                    <select id="algorithm" disabled>
+                        <option value="minimax">Minimax</option>
+                        <option value="alpha_beta" selected>Alpha-Beta</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="evaluation">Evaluation Function</label>
+                    <select id="evaluation" disabled>
+                        <option value="material">Material Only</option>
+                        <option value="enhanced">Material + Position</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="search-depth">Search Depth</label>
+
+                    <select id="search-depth" disabled>
+                        <option value="1">1 ply</option>
+                        <option value="2">2 plies</option>
+                        <option value="3">3 plies</option>
+                        <option value="4" selected>4 plies</option>
+                        <option value="5">5 plies</option>
+                    </select>
+                </div>
+                <button id="best-move-btn" disabled>Find Best Move</button>
+            </section>
+            <section class="search-results">
+                <h2>Search Results</h2>
+
+                <div class="results-grid">
+                    <div class="result-item">
+                        <span>Best Move</span>
+                        <strong id="best-move-result">-</strong>
+                    </div>
+                    <div class="result-item">
+                        <span>Evaluation</span>
+                        <strong id="evaluation-result">-</strong>
+                    </div>
+                    <div class="result-item">
+                        <span>Nodes Searched</span>
+                        <strong id="nodes-result">-</strong>
+                    </div>
+                    <div class="result-item">
+                        <span>Search Time</span>
+                        <strong id="time-result">-</strong>
+                    </div>
+                </div>
+            </section>
+            <section class="move-history">
+                <h2>Move History</h2>
+                <ol id="move-history"></ol>
+            </section>
+            <section class="position-controls">
+                <h2>Load Position</h2>
+                <label for="fen-input">FEN Position</label>
+                <input type="text" id="fen-input" placeholder="Enter FEN position">
+                <button id="load-fen-btn">Load FEN</button>
+            </section>
+        </aside>
+    </main>
+    <footer class="game-status">
+        <p id="game-status" role="status">Status</p>
+
+    </footer>
     
 </body>
 </html>
