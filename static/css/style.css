@@ -1,0 +1,421 @@
+/* Chess AI - page styles */
+
+:root {
+    --bg: #f4f1ea;
+    --panel: #ffffff;
+    --text: #23211d;
+    --muted: #6b665c;
+    --border: #ddd6c8;
+    --accent: #2f6f4f;
+    --accent-text: #ffffff;
+    --error: #b3261e;
+
+    --light-square: #eeddc0;
+    --dark-square: #b48a64;
+    --last-move: rgba(240, 200, 60, 0.55);
+    --selected: rgba(47, 111, 79, 0.55);
+    --hint: rgba(60, 120, 220, 0.45);
+    --target: rgba(35, 33, 29, 0.28);
+    --check: rgba(210, 40, 40, 0.85);
+
+    --radius: 10px;
+    --board-size: min(92vw, 560px);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.4;
+}
+
+h1, h2 {
+    margin: 0;
+}
+
+h2 {
+    font-size: 1rem;
+    margin-bottom: 0.6rem;
+}
+
+button,
+select,
+input {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+    border: 1px solid var(--accent);
+    background: var(--accent);
+    color: var(--accent-text);
+    border-radius: 6px;
+    padding: 0.45rem 0.9rem;
+}
+
+button.secondary {
+    background: transparent;
+    color: var(--accent);
+}
+
+button:disabled,
+select:disabled,
+input:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+button:focus-visible,
+select:focus-visible,
+input:focus-visible {
+    outline: 3px solid var(--hint);
+    outline-offset: 2px;
+}
+
+/* ---- Header and mode buttons ------------------------------------------- */
+
+.app-header {
+    text-align: center;
+    padding: 1.2rem 1rem 0.4rem;
+}
+
+.app-header p {
+    margin: 0.2rem 0 0;
+    color: var(--muted);
+}
+
+.game-modes {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding: 0.6rem 1rem 1rem;
+}
+
+.game-modes button {
+    background: var(--panel);
+    color: var(--text);
+    border-color: var(--border);
+}
+
+.game-modes button.active {
+    background: var(--accent);
+    color: var(--accent-text);
+    border-color: var(--accent);
+}
+
+/* ---- Layout -------------------------------------------------------------- */
+
+.game-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 1.5rem;
+    padding: 0 1rem 1rem;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.board-panel {
+    width: var(--board-size);
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.side-panel {
+    flex: 1 1 300px;
+    max-width: 420px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.side-panel > section,
+#game-controls {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 0.9rem 1rem;
+}
+
+/* ---- Players ------------------------------------------------------------- */
+
+.player-info {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    padding: 0.4rem 0.8rem;
+    border-radius: var(--radius);
+    border: 2px solid transparent;
+}
+
+.player-info h2 {
+    margin: 0;
+    font-size: 1rem;
+}
+
+.player-info p {
+    margin: 0;
+    color: var(--muted);
+}
+
+.player-info.to-move {
+    border-color: var(--accent);
+    background: var(--panel);
+}
+
+/* ---- Board --------------------------------------------------------------- */
+
+#chessboard {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    grid-template-rows: repeat(8, 1fr);
+    width: var(--board-size);
+    height: var(--board-size);
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.18);
+    user-select: none;
+}
+
+.square {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-radius: 0;
+    padding: 0;
+    margin: 0;
+    color: inherit;
+    cursor: pointer;
+}
+
+.square.light { background: var(--light-square); }
+.square.dark  { background: var(--dark-square); }
+
+/* Highlights are drawn as overlays so they work on both square colours. */
+.square.last-move::before,
+.square.hint::before,
+.square.selected::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+}
+
+.square.last-move::before { background: var(--last-move); }
+.square.hint::before      { background: var(--hint); }
+.square.selected::before  { background: var(--selected); }
+
+.square.in-check {
+    background-image: radial-gradient(circle, var(--check) 0%, rgba(210, 40, 40, 0.4) 45%, transparent 75%);
+}
+
+/* Legal move targets: a dot on empty squares, a ring around capturable pieces. */
+.square.move-target::after {
+    content: "";
+    position: absolute;
+    width: 30%;
+    height: 30%;
+    border-radius: 50%;
+    background: var(--target);
+}
+
+.square.capture-target::after {
+    content: "";
+    position: absolute;
+    inset: 4%;
+    border-radius: 50%;
+    border: calc(var(--board-size) / 100) solid var(--target);
+}
+
+.piece {
+    position: relative;
+    z-index: 1;
+    font-size: calc(var(--board-size) / 8 * 0.78);
+    line-height: 1;
+    font-family: "Segoe UI Symbol", "DejaVu Sans", "Noto Sans Symbols 2", "Arial Unicode MS", sans-serif;
+}
+
+.piece.white {
+    color: #fdfbf7;
+    text-shadow:
+        0 0 1px #000, 1px 1px 0 #000, -1px -1px 0 #000,
+        1px -1px 0 #000, -1px 1px 0 #000, 0 2px 3px rgba(0, 0, 0, 0.35);
+}
+
+.piece.black {
+    color: #1d1b18;
+    text-shadow: 0 1px 2px rgba(255, 255, 255, 0.25);
+}
+
+.coord {
+    position: absolute;
+    z-index: 2;
+    font-size: calc(var(--board-size) / 40);
+    font-weight: 600;
+    opacity: 0.75;
+    pointer-events: none;
+}
+
+.coord-rank { top: 3%; left: 4%; }
+.coord-file { bottom: 2%; right: 5%; }
+.square.light .coord { color: var(--dark-square); }
+.square.dark .coord  { color: var(--light-square); }
+
+body.thinking #chessboard {
+    cursor: progress;
+}
+
+/* ---- Controls and settings --------------------------------------------- */
+
+#game-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+#game-controls h2 {
+    flex-basis: 100%;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    margin-bottom: 0.7rem;
+}
+
+.form-group select,
+.position-controls input {
+    padding: 0.4rem 0.5rem;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: #fff;
+    color: var(--text);
+}
+
+.checkbox-group {
+    flex-direction: row;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.hint {
+    margin: 0 0 0.8rem;
+    font-size: 0.85rem;
+    color: var(--muted);
+    min-height: 1.2em;
+}
+
+.results-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.6rem;
+}
+
+.result-item {
+    display: flex;
+    flex-direction: column;
+    background: var(--bg);
+    border-radius: 6px;
+    padding: 0.5rem 0.6rem;
+}
+
+.result-item span {
+    font-size: 0.8rem;
+    color: var(--muted);
+}
+
+.result-item strong {
+    font-size: 1.1rem;
+    font-variant-numeric: tabular-nums;
+}
+
+#move-history {
+    margin: 0;
+    padding-left: 2rem;
+    max-height: 12rem;
+    overflow-y: auto;
+    font-variant-numeric: tabular-nums;
+    white-space: pre;
+}
+
+.position-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+/* ---- Status bar ---------------------------------------------------------- */
+
+.game-status {
+    text-align: center;
+    padding: 0.5rem 1rem 1.5rem;
+}
+
+.game-status p {
+    display: inline-block;
+    margin: 0;
+    padding: 0.5rem 1rem;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+}
+
+.game-status p.error {
+    color: var(--error);
+    border-color: var(--error);
+}
+
+/* ---- Promotion picker ---------------------------------------------------- */
+
+.promotion-dialog {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 10;
+}
+
+.promotion-dialog[hidden] {
+    display: none;
+}
+
+.promotion-box {
+    background: var(--panel);
+    border-radius: var(--radius);
+    padding: 1rem 1.2rem;
+    text-align: center;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+}
+
+.promotion-box p {
+    margin: 0 0 0.6rem;
+}
+
+.promotion-choices {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 0.8rem;
+}
+
+.promotion-choice {
+    width: 64px;
+    height: 64px;
+    font-size: 44px;
+    background: var(--light-square);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0;
+}

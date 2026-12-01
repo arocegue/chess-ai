@@ -25,6 +25,7 @@ We may use the open-source datasets of chess evaluations and games from Lichess 
 We will be planning to use the following open-source libraries:
   - python-chess: An open-source Python chess library that will handle all of the chess game logic such as board representation, legal move generation, and chess rules. This will allow us to primarily focus on the chess AI aspect.
   - Stockfish: An open-source chess engine that will be used only as a benchmark for comparison with our AI.
+  - Simplified Evaluation Function (Tomasz Michniewski, Chess Programming Wiki): the piece-square table values and the endgame rule in `ai/evaluation.py` are taken from https://www.chessprogramming.org/Simplified_Evaluation_Function
 
 The Mini-max algorithm, Alpha-beta pruning implementation, heuristic evaluation function, and performance analysis will be implemented by our group.
 
@@ -38,7 +39,7 @@ Each team member should create their own local virtual environment. Do **not** c
 
 ## Prerequisites
 
-Make sure Python 3 is installed on your computer. Pref >=3.14
+Make sure Python 3 is installed on your computer. Pref >=3.14 (3.13 also works; the current code was tested with it).
 
 You can check your Python version with:
 
@@ -79,6 +80,8 @@ This creates a local `.venv` folder containing an isolated Python environment fo
 ```powershell
 .\.venv\Scripts\Activate.ps1
 ```
+
+If PowerShell says running scripts is disabled, see [Troubleshooting](#troubleshooting).
 
 ### Command Prompt
 
@@ -180,3 +183,130 @@ deactivate
 ```
 
 ---
+
+# Running the Project
+
+Run every command below from the repository root (the `chess-ai` folder that contains `app.py`), with the virtual environment activated.
+
+## Play against the AI
+
+```bash
+python app.py
+```
+
+Then open http://127.0.0.1:5000 in your browser. Stop the server with `Ctrl+C`.
+
+Choose a mode at the top of the page:
+
+- **Play Against AI**: pick your colour under *You Play* and the AI answers each move automatically. *Undo Move* takes back your move and the AI's reply.
+- **Local Multiplayer**: two people share the board; the AI stays out.
+- **Analyze Position**: after every move, the AI's suggested move is highlighted in blue.
+
+Click a piece to see its legal moves, then click a highlighted square to move.
+
+*Engine Settings* control how the AI searches:
+
+| Setting | Options | Notes |
+| --- | --- | --- |
+| Search Algorithm | Minimax, Alpha-Beta | Alpha-Beta gives the same moves much faster. Minimax is limited to depth 3. |
+| Evaluation Function | Material Only, Material + Position | Material + Position also uses piece-square tables. |
+| Search Depth | 1 to 5 plies | Alpha-Beta at depth 4 usually takes under a second per move; depth 5 can take 15-20 s. |
+| Quiescence search | on / off | Keeps searching captures past the depth limit. Off shows the horizon effect. |
+
+*Find Best Move* shows the AI's suggestion in any mode without playing it. *Load Position* sets up any position from a FEN string.
+
+## Run the tests
+
+```bash
+python -m pytest
+```
+
+This runs all tests in `tests/` (about 30 seconds). To run one file:
+
+```bash
+python -m pytest tests/test_alpha_beta.py
+```
+
+## Compare minimax and alpha-beta
+
+```bash
+python -m benchmark.compare_search
+```
+
+For three test positions, this prints the move each search chose, its score, how many positions it searched and how long it took, and checks that all searches agree on the score.
+
+```bash
+python -m benchmark.compare_search 4                # depths 1-4 (about a minute)
+python -m benchmark.compare_search 2 --quiescence   # with quiescence search on
+```
+
+Quiescence search is off by default in this script, so the table compares the search algorithms themselves. With it on, plain minimax gets very slow, so keep the depth at 2 or below.
+
+## Get a move from the command line
+
+```bash
+python -m ai.alpha_beta 4
+python -m ai.alpha_beta 3 "6k1/5ppp/8/8/8/8/8/R5K1 w - - 0 1"
+python -m ai.minimax 3
+```
+
+The number is the search depth. Add a FEN string in quotes to analyze a position other than the starting one.
+
+## Use the AI from Python
+
+```python
+import chess
+from ai.alpha_beta import find_best_move
+from ai.evaluation import static_material
+
+board = chess.Board()
+move, score, stats = find_best_move(board, 4)
+print(board.san(move), score, stats["nodes"])
+
+# The same search with the basic (material only) evaluation and no quiescence search.
+# Every opening move scores 0 with material only, so this one just plays the first move it finds (Nh3).
+move, score, stats = find_best_move(board, 3, evaluate=static_material, use_quiescence=False)
+```
+
+`score` is in centipawns (100 = one pawn) from White's point of view. `ai.minimax.find_best_move` takes the same arguments, except `use_move_ordering`.
+
+## Project layout
+
+| Path | Contents |
+| --- | --- |
+| `app.py` | Flask web app and its JSON API |
+| `ai/minimax.py` | Minimax with depth-limited search |
+| `ai/alpha_beta.py` | Alpha-beta pruning |
+| `ai/move_ordering.py` | Move ordering (captures first, MVV-LVA) |
+| `ai/quiescence.py` | Quiescence search (avoids the horizon effect) |
+| `ai/evaluation.py` | Evaluation functions: material only, and material + piece-square tables |
+| `chess_engine/game.py` | `ChessGame` class used by the web app |
+| `benchmark/compare_search.py` | Minimax vs alpha-beta comparison |
+| `benchmark/stockfish.py` | Stockfish benchmark (not written yet) |
+| `templates/`, `static/` | The web page, its JavaScript and CSS |
+| `tests/` | Tests for everything above |
+| `prototype.ipynb`, `prototyping.ipynb` | Exploration notebooks |
+
+## Troubleshooting
+
+**`No module named pytest`** (or `chess`, or `flask`): the virtual environment isn't active, or the requirements aren't installed in it. Activate it (step 3 above) and install the requirements (step 4). On Windows you can also skip activating and call the environment's Python directly:
+
+```powershell
+.\.venv\Scripts\python -m pytest
+```
+
+**`No module named 'benchmark'`** (or `'ai'`): the command was run from the wrong folder. Run it from the repository root, the folder that contains `app.py`.
+
+**PowerShell says running scripts is disabled** when you activate the environment: use `.\.venv\Scripts\python` as shown above instead of activating. Or allow local scripts for your user account, as the Python documentation suggests:
+
+```powershell
+Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
+```
+
+**Port 5000 is already in use**: another copy of the app is still running, so stop it with `Ctrl+C`. On macOS, the AirPlay Receiver also uses port 5000; turn it off in System Settings, or run the app on another port:
+
+```bash
+flask --app app run --debug --port 5001
+```
+
+**The AI takes too long**: Minimax and depth 5 are slow by design. Use Alpha-Beta at depth 3 or 4.
