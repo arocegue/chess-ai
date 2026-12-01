@@ -15,52 +15,60 @@
         <p>CPSC 481 - Artificial Intelligence</p>
     </header>
     <nav class="game-modes">
-        <button id="multiplayer-mode" class="active">Local Multiplayer</button>
-        <button id="ai-mode" disabled>Play Against AI</button>
+        <button id="multiplayer-mode">Local Multiplayer</button>
+        <button id="ai-mode" class="active">Play Against AI</button>
         <button id="analysis-mode">Analyze Position</button>
     </nav>
     <main class="game-container">
         <section class="board-panel">
-            <div class="player-info" id="black-player">
-                <h2>Player 2</h2>
-                <p>Black</p>
+            <div class="player-info" id="top-player">
+                <h2 id="top-player-name">AI</h2>
+                <p id="top-player-color">Black</p>
             </div>
 
-            <div id="chessboard"></div>
+            <div id="chessboard" aria-label="Chess board"></div>
 
-            <div class="player-info" id="white-player">
-                <h2>Player 1</h2>
-                <p>White</p>
+            <div class="player-info" id="bottom-player">
+                <h2 id="bottom-player-name">You</h2>
+                <p id="bottom-player-color">White</p>
             </div>
 
             <div id="game-controls">
                 <h2>Game Controls</h2>
-    
+
                 <button id="reset-btn">New Game</button>
                 <button id="undo-btn">Undo Move</button>
+                <button id="flip-btn">Flip Board</button>
             </div>
         </section>
         <aside class="side-panel">
             <section class="engine-settings">
                 <h2>Engine Settings</h2>
                 <div class="form-group">
+                    <label for="player-color">You Play</label>
+                    <select id="player-color">
+                        <option value="white" selected>White</option>
+                        <option value="black">Black</option>
+                    </select>
+                </div>
+                <div class="form-group">
                     <label for="algorithm">Search Algorithm</label>
-                    <select id="algorithm" disabled>
+                    <select id="algorithm">
                         <option value="minimax">Minimax</option>
                         <option value="alpha_beta" selected>Alpha-Beta</option>
                     </select>
                 </div>
                 <div class="form-group">
                     <label for="evaluation">Evaluation Function</label>
-                    <select id="evaluation" disabled>
+                    <select id="evaluation">
                         <option value="material">Material Only</option>
-                        <option value="enhanced">Material + Position</option>
+                        <option value="enhanced" selected>Material + Position</option>
                     </select>
                 </div>
                 <div class="form-group">
                     <label for="search-depth">Search Depth</label>
 
-                    <select id="search-depth" disabled>
+                    <select id="search-depth">
                         <option value="1">1 ply</option>
                         <option value="2">2 plies</option>
                         <option value="3">3 plies</option>
@@ -68,7 +76,12 @@
                         <option value="5">5 plies</option>
                     </select>
                 </div>
-                <button id="best-move-btn" disabled>Find Best Move</button>
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="quiescence" checked>
+                    <label for="quiescence">Quiescence search</label>
+                </div>
+                <p id="search-hint" class="hint"></p>
+                <button id="best-move-btn">Find Best Move</button>
             </section>
             <section class="search-results">
                 <h2>Search Results</h2>
@@ -80,7 +93,7 @@
                     </div>
                     <div class="result-item">
                         <span>Evaluation</span>
-                        <strong id="evaluation-result">-</strong>
+                        <strong id="evaluation-result" title="+ means White is better (in pawns). #3 = mate in 3, #-3 = Black mates in 3.">-</strong>
                     </div>
                     <div class="result-item">
                         <span>Nodes Searched</span>
@@ -105,9 +118,15 @@
         </aside>
     </main>
     <footer class="game-status">
-        <p id="game-status" role="status">Status</p>
-
+        <p id="game-status" role="status">Loading...</p>
     </footer>
-    
+
+    <div id="promotion-dialog" class="promotion-dialog" hidden>
+        <div class="promotion-box" role="dialog" aria-label="Choose promotion piece">
+            <p>Promote to:</p>
+            <div class="promotion-choices" id="promotion-choices"></div>
+            <button id="promotion-cancel" class="secondary">Cancel</button>
+        </div>
+    </div>
 </body>
 </html>
