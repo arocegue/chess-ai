@@ -1,0 +1,601 @@
+position_id,position_name,category,turn,fen,depth,repetition,stockfish_move,stockfish_nodes,stockfish_time_s,stockfish_wall_time_s,stockfish_reported_depth,stockfish_name,stockfish_threads,stockfish_hash_mb
+OP01,Starting Position,opening,white,rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1,1,1,d2d4,20,0.001,0.004604700021445751,1,Stockfish 19,1,16
+OP01,Starting Position,opening,white,rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1,2,1,e2e4,148,0.001,0.0046744998544454575,2,Stockfish 19,1,16
+OP01,Starting Position,opening,white,rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1,3,1,e2e4,1128,0.001,0.005712300073355436,3,Stockfish 19,1,16
+OP01,Starting Position,opening,white,rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1,4,1,e2e4,1262,0.002,0.006200999952852726,4,Stockfish 19,1,16
+OP01,Starting Position,opening,white,rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1,5,1,e2e4,1692,0.002,0.0064680001232773066,5,Stockfish 19,1,16
+OP02,King's Pawn Opening,opening,black,rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1,1,1,e7e5,22,0.001,0.004437899915501475,1,Stockfish 19,1,16
+OP02,King's Pawn Opening,opening,black,rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1,2,1,e7e5,48,0.001,0.004782400093972683,2,Stockfish 19,1,16
+OP02,King's Pawn Opening,opening,black,rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1,3,1,c7c5,585,0.002,0.00575889996252954,3,Stockfish 19,1,16
+OP02,King's Pawn Opening,opening,black,rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1,4,1,c7c5,702,0.001,0.004497499903663993,4,Stockfish 19,1,16
+OP02,King's Pawn Opening,opening,black,rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1,5,1,c7c5,1046,0.001,0.005339300027117133,5,Stockfish 19,1,16
+OP03,Sicilian Defense,opening,white,rnbqkbnr/pp1ppppp/8/2p5/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2,1,1,g1f3,32,0.001,0.004083800129592419,1,Stockfish 19,1,16
+OP03,Sicilian Defense,opening,white,rnbqkbnr/pp1ppppp/8/2p5/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2,2,1,g1f3,172,0.001,0.004982899874448776,2,Stockfish 19,1,16
+OP03,Sicilian Defense,opening,white,rnbqkbnr/pp1ppppp/8/2p5/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2,3,1,g1f3,232,0.001,0.005536200013011694,3,Stockfish 19,1,16
+OP03,Sicilian Defense,opening,white,rnbqkbnr/pp1ppppp/8/2p5/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2,4,1,g1f3,1320,0.001,0.005183300003409386,4,Stockfish 19,1,16
+OP03,Sicilian Defense,opening,white,rnbqkbnr/pp1ppppp/8/2p5/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2,5,1,c2c3,1549,0.001,0.006187899969518185,5,Stockfish 19,1,16
+OP04,French Defense: Normal Variation,opening,black,rnbqkbnr/pppp1ppp/4p3/8/3PP3/8/PPP2PPP/RNBQKBNR b KQkq - 0 2,1,1,d7d5,39,0.001,0.004734199959784746,1,Stockfish 19,1,16
+OP04,French Defense: Normal Variation,opening,black,rnbqkbnr/pppp1ppp/4p3/8/3PP3/8/PPP2PPP/RNBQKBNR b KQkq - 0 2,2,1,d7d5,89,0.001,0.004153800196945667,2,Stockfish 19,1,16
+OP04,French Defense: Normal Variation,opening,black,rnbqkbnr/pppp1ppp/4p3/8/3PP3/8/PPP2PPP/RNBQKBNR b KQkq - 0 2,3,1,c7c5,238,0.001,0.00472459988668561,3,Stockfish 19,1,16
+OP04,French Defense: Normal Variation,opening,black,rnbqkbnr/pppp1ppp/4p3/8/3PP3/8/PPP2PPP/RNBQKBNR b KQkq - 0 2,4,1,d7d5,428,0.001,0.0042993000242859125,4,Stockfish 19,1,16
+OP04,French Defense: Normal Variation,opening,black,rnbqkbnr/pppp1ppp/4p3/8/3PP3/8/PPP2PPP/RNBQKBNR b KQkq - 0 2,5,1,d7d5,945,0.001,0.005349199986085296,5,Stockfish 19,1,16
+OP05,Queen's Gambit,opening,black,rnbqkbnr/ppp1pppp/8/3p4/2PP4/8/PP2PPPP/RNBQKBNR b KQkq - 0 2,1,1,d5c4,30,0.001,0.005256199976429343,1,Stockfish 19,1,16
+OP05,Queen's Gambit,opening,black,rnbqkbnr/ppp1pppp/8/3p4/2PP4/8/PP2PPPP/RNBQKBNR b KQkq - 0 2,2,1,d5c4,186,0.001,0.004255699925124645,2,Stockfish 19,1,16
+OP05,Queen's Gambit,opening,black,rnbqkbnr/ppp1pppp/8/3p4/2PP4/8/PP2PPPP/RNBQKBNR b KQkq - 0 2,3,1,e7e6,846,0.001,0.005160899832844734,3,Stockfish 19,1,16
+OP05,Queen's Gambit,opening,black,rnbqkbnr/ppp1pppp/8/3p4/2PP4/8/PP2PPPP/RNBQKBNR b KQkq - 0 2,4,1,e7e6,1019,0.001,0.004714099923148751,4,Stockfish 19,1,16
+OP05,Queen's Gambit,opening,black,rnbqkbnr/ppp1pppp/8/3p4/2PP4/8/PP2PPPP/RNBQKBNR b KQkq - 0 2,5,1,d5c4,3962,0.003,0.008384099928662181,5,Stockfish 19,1,16
+OP06,Italian Game: Giuoco Piano,opening,white,r1bqk1nr/pppp1ppp/2n5/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4,1,1,e1g1,36,0.001,0.005017400020733476,1,Stockfish 19,1,16
+OP06,Italian Game: Giuoco Piano,opening,white,r1bqk1nr/pppp1ppp/2n5/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4,2,1,c2c3,134,0.001,0.005085699958726764,2,Stockfish 19,1,16
+OP06,Italian Game: Giuoco Piano,opening,white,r1bqk1nr/pppp1ppp/2n5/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4,3,1,c2c3,470,0.001,0.004495499888435006,3,Stockfish 19,1,16
+OP06,Italian Game: Giuoco Piano,opening,white,r1bqk1nr/pppp1ppp/2n5/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4,4,1,c2c3,569,0.001,0.005246700020506978,4,Stockfish 19,1,16
+OP06,Italian Game: Giuoco Piano,opening,white,r1bqk1nr/pppp1ppp/2n5/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4,5,1,c2c3,725,0.001,0.005795000120997429,5,Stockfish 19,1,16
+OP07,Ruy Lopez,opening,black,r1bqkbnr/pppp1ppp/2n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3,1,1,g8f6,52,0.001,0.004718099953606725,1,Stockfish 19,1,16
+OP07,Ruy Lopez,opening,black,r1bqkbnr/pppp1ppp/2n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3,2,1,g8f6,97,0.001,0.0048131998628377914,2,Stockfish 19,1,16
+OP07,Ruy Lopez,opening,black,r1bqkbnr/pppp1ppp/2n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3,3,1,g8f6,155,0.001,0.0040200999937951565,3,Stockfish 19,1,16
+OP07,Ruy Lopez,opening,black,r1bqkbnr/pppp1ppp/2n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3,4,1,g8e7,1271,0.002,0.005815000040456653,4,Stockfish 19,1,16
+OP07,Ruy Lopez,opening,black,r1bqkbnr/pppp1ppp/2n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3,5,1,g8e7,1541,0.003,0.006903999950736761,5,Stockfish 19,1,16
+OP08,King's Indian Defense,opening,white,rnbqk2r/ppppppbp/5np1/8/2PP4/2N5/PP2PPPP/R1BQKBNR w KQkq - 2 4,1,1,e2e4,33,0.001,0.004660899983718991,1,Stockfish 19,1,16
+OP08,King's Indian Defense,opening,white,rnbqk2r/ppppppbp/5np1/8/2PP4/2N5/PP2PPPP/R1BQKBNR w KQkq - 2 4,2,1,e2e4,73,0.001,0.004905399866402149,2,Stockfish 19,1,16
+OP08,King's Indian Defense,opening,white,rnbqk2r/ppppppbp/5np1/8/2PP4/2N5/PP2PPPP/R1BQKBNR w KQkq - 2 4,3,1,e2e4,710,0.001,0.005587700055912137,3,Stockfish 19,1,16
+OP08,King's Indian Defense,opening,white,rnbqk2r/ppppppbp/5np1/8/2PP4/2N5/PP2PPPP/R1BQKBNR w KQkq - 2 4,4,1,e2e4,1346,0.001,0.00485390005633235,4,Stockfish 19,1,16
+OP08,King's Indian Defense,opening,white,rnbqk2r/ppppppbp/5np1/8/2PP4/2N5/PP2PPPP/R1BQKBNR w KQkq - 2 4,5,1,e2e4,3067,0.002,0.0064772001933306456,5,Stockfish 19,1,16
+MG01,Fischer vs. Spassky (1972) - After White's 14th move,middlegame,black,rnr3k1/p3qpp1/1p2b2p/1Bpp4/3P4/Q3PN2/PP3PPP/2R1K2R b K - 3 14,1,1,a7a6,61,0.001,0.005148899974301457,1,Stockfish 19,1,16
+MG01,Fischer vs. Spassky (1972) - After White's 14th move,middlegame,black,rnr3k1/p3qpp1/1p2b2p/1Bpp4/3P4/Q3PN2/PP3PPP/2R1K2R b K - 3 14,2,1,a7a6,106,0.001,0.0044588998425751925,2,Stockfish 19,1,16
+MG01,Fischer vs. Spassky (1972) - After White's 14th move,middlegame,black,rnr3k1/p3qpp1/1p2b2p/1Bpp4/3P4/Q3PN2/PP3PPP/2R1K2R b K - 3 14,3,1,b8d7,698,0.001,0.005459300009533763,3,Stockfish 19,1,16
+MG01,Fischer vs. Spassky (1972) - After White's 14th move,middlegame,black,rnr3k1/p3qpp1/1p2b2p/1Bpp4/3P4/Q3PN2/PP3PPP/2R1K2R b K - 3 14,4,1,b8d7,2523,0.003,0.007757700048387051,4,Stockfish 19,1,16
+MG01,Fischer vs. Spassky (1972) - After White's 14th move,middlegame,black,rnr3k1/p3qpp1/1p2b2p/1Bpp4/3P4/Q3PN2/PP3PPP/2R1K2R b K - 3 14,5,1,b8d7,4446,0.004,0.008542299969121814,5,Stockfish 19,1,16
+MG02,Fischer vs. Spassky (1972) - After Black's 18th move,middlegame,white,2r2qk1/r2n1pp1/p3b2p/2pp4/3N4/Q3P3/PP2BPPP/2R2RK1 w - - 6 19,1,1,d4e6,67,0.001,0.00430270005017519,1,Stockfish 19,1,16
+MG02,Fischer vs. Spassky (1972) - After Black's 18th move,middlegame,white,2r2qk1/r2n1pp1/p3b2p/2pp4/3N4/Q3P3/PP2BPPP/2R2RK1 w - - 6 19,2,1,d4e6,203,0.001,0.0046363999135792255,2,Stockfish 19,1,16
+MG02,Fischer vs. Spassky (1972) - After Black's 18th move,middlegame,white,2r2qk1/r2n1pp1/p3b2p/2pp4/3N4/Q3P3/PP2BPPP/2R2RK1 w - - 6 19,3,1,d4e6,266,0.001,0.004937200108543038,3,Stockfish 19,1,16
+MG02,Fischer vs. Spassky (1972) - After Black's 18th move,middlegame,white,2r2qk1/r2n1pp1/p3b2p/2pp4/3N4/Q3P3/PP2BPPP/2R2RK1 w - - 6 19,4,1,d4e6,983,0.001,0.004700400168076158,4,Stockfish 19,1,16
+MG02,Fischer vs. Spassky (1972) - After Black's 18th move,middlegame,white,2r2qk1/r2n1pp1/p3b2p/2pp4/3N4/Q3P3/PP2BPPP/2R2RK1 w - - 6 19,5,1,d4e6,1220,0.001,0.00561629980802536,5,Stockfish 19,1,16
+MG03,Anand vs. Carlsen (2013) - After White's 14th move,middlegame,black,r1bq1rk1/p4ppp/5n2/1p1p4/2pP2P1/PnP1PPN1/R5BP/2BQ1RK1 b - - 1 14,1,1,b3c1,44,0.001,0.00420759990811348,1,Stockfish 19,1,16
+MG03,Anand vs. Carlsen (2013) - After White's 14th move,middlegame,black,r1bq1rk1/p4ppp/5n2/1p1p4/2pP2P1/PnP1PPN1/R5BP/2BQ1RK1 b - - 1 14,2,1,b3c1,93,0.001,0.004914300050586462,2,Stockfish 19,1,16
+MG03,Anand vs. Carlsen (2013) - After White's 14th move,middlegame,black,r1bq1rk1/p4ppp/5n2/1p1p4/2pP2P1/PnP1PPN1/R5BP/2BQ1RK1 b - - 1 14,3,1,b3c1,138,0.001,0.004880300024524331,3,Stockfish 19,1,16
+MG03,Anand vs. Carlsen (2013) - After White's 14th move,middlegame,black,r1bq1rk1/p4ppp/5n2/1p1p4/2pP2P1/PnP1PPN1/R5BP/2BQ1RK1 b - - 1 14,4,1,a7a5,1378,0.001,0.005338700022548437,4,Stockfish 19,1,16
+MG03,Anand vs. Carlsen (2013) - After White's 14th move,middlegame,black,r1bq1rk1/p4ppp/5n2/1p1p4/2pP2P1/PnP1PPN1/R5BP/2BQ1RK1 b - - 1 14,5,1,b3c1,2101,0.001,0.005925900069996715,5,Stockfish 19,1,16
+MG04,Anand vs. Carlsen (2013) - After Black's 18th move,middlegame,white,2bq1rk1/2n2ppp/r7/pp1pP1P1/2pP4/P1P2PN1/R5BP/2Q2RK1 w - - 1 19,1,1,f3f4,33,0.001,0.004488100064918399,1,Stockfish 19,1,16
+MG04,Anand vs. Carlsen (2013) - After Black's 18th move,middlegame,white,2bq1rk1/2n2ppp/r7/pp1pP1P1/2pP4/P1P2PN1/R5BP/2Q2RK1 w - - 1 19,2,1,f3f4,357,0.001,0.004365999950096011,2,Stockfish 19,1,16
+MG04,Anand vs. Carlsen (2013) - After Black's 18th move,middlegame,white,2bq1rk1/2n2ppp/r7/pp1pP1P1/2pP4/P1P2PN1/R5BP/2Q2RK1 w - - 1 19,3,1,f3f4,418,0.001,0.004901199834421277,3,Stockfish 19,1,16
+MG04,Anand vs. Carlsen (2013) - After Black's 18th move,middlegame,white,2bq1rk1/2n2ppp/r7/pp1pP1P1/2pP4/P1P2PN1/R5BP/2Q2RK1 w - - 1 19,4,1,f3f4,523,0.001,0.0040519998874515295,4,Stockfish 19,1,16
+MG04,Anand vs. Carlsen (2013) - After Black's 18th move,middlegame,white,2bq1rk1/2n2ppp/r7/pp1pP1P1/2pP4/P1P2PN1/R5BP/2Q2RK1 w - - 1 19,5,1,f3f4,647,0.001,0.004509299993515015,5,Stockfish 19,1,16
+MG05,Carlsen vs. Karjakin (2016) - After White's 14th move,middlegame,black,r1b2rk1/ppp2pp1/2np1q1p/1B2p3/4P3/2PPNNPn/PP3P1P/R2Q1R1K b - - 2 14,1,1,c6e7,45,0.001,0.003993299789726734,1,Stockfish 19,1,16
+MG05,Carlsen vs. Karjakin (2016) - After White's 14th move,middlegame,black,r1b2rk1/ppp2pp1/2np1q1p/1B2p3/4P3/2PPNNPn/PP3P1P/R2Q1R1K b - - 2 14,2,1,c6e7,87,0.001,0.004219399997964501,2,Stockfish 19,1,16
+MG05,Carlsen vs. Karjakin (2016) - After White's 14th move,middlegame,black,r1b2rk1/ppp2pp1/2np1q1p/1B2p3/4P3/2PPNNPn/PP3P1P/R2Q1R1K b - - 2 14,3,1,c6e7,629,0.001,0.004283899907022715,3,Stockfish 19,1,16
+MG05,Carlsen vs. Karjakin (2016) - After White's 14th move,middlegame,black,r1b2rk1/ppp2pp1/2np1q1p/1B2p3/4P3/2PPNNPn/PP3P1P/R2Q1R1K b - - 2 14,4,1,c6e7,1419,0.002,0.005486099980771542,4,Stockfish 19,1,16
+MG05,Carlsen vs. Karjakin (2016) - After White's 14th move,middlegame,black,r1b2rk1/ppp2pp1/2np1q1p/1B2p3/4P3/2PPNNPn/PP3P1P/R2Q1R1K b - - 2 14,5,1,c6e7,1665,0.002,0.00644009979441762,5,Stockfish 19,1,16
+MG06,Carlsen vs. Karjakin (2016) - After Black's 18th move,middlegame,white,r4rk1/1p3pp1/2ppbqnp/p3p3/P3P3/1BPPNNPn/1P2QP1P/R4R1K w - - 1 19,1,1,f3d2,53,0.001,0.003963199909776449,1,Stockfish 19,1,16
+MG06,Carlsen vs. Karjakin (2016) - After Black's 18th move,middlegame,white,r4rk1/1p3pp1/2ppbqnp/p3p3/P3P3/1BPPNNPn/1P2QP1P/R4R1K w - - 1 19,2,1,f3d2,102,0.001,0.004440199816599488,2,Stockfish 19,1,16
+MG06,Carlsen vs. Karjakin (2016) - After Black's 18th move,middlegame,white,r4rk1/1p3pp1/2ppbqnp/p3p3/P3P3/1BPPNNPn/1P2QP1P/R4R1K w - - 1 19,3,1,f3d2,197,0.001,0.006018300075083971,3,Stockfish 19,1,16
+MG06,Carlsen vs. Karjakin (2016) - After Black's 18th move,middlegame,white,r4rk1/1p3pp1/2ppbqnp/p3p3/P3P3/1BPPNNPn/1P2QP1P/R4R1K w - - 1 19,4,1,f3d2,280,0.001,0.004297599894925952,4,Stockfish 19,1,16
+MG06,Carlsen vs. Karjakin (2016) - After Black's 18th move,middlegame,white,r4rk1/1p3pp1/2ppbqnp/p3p3/P3P3/1BPPNNPn/1P2QP1P/R4R1K w - - 1 19,5,1,f3d2,435,0.001,0.00460660015232861,5,Stockfish 19,1,16
+MG07,Carlsen vs. Caruana (2018) - After White's 14th move,middlegame,black,r1b1kb1r/pp1n1ppp/2ppn3/8/3P1N2/N1P2P2/PP4PP/R1B1KB1R b KQkq - 1 14,1,1,d7b6,61,0.001,0.004262799862772226,1,Stockfish 19,1,16
+MG07,Carlsen vs. Caruana (2018) - After White's 14th move,middlegame,black,r1b1kb1r/pp1n1ppp/2ppn3/8/3P1N2/N1P2P2/PP4PP/R1B1KB1R b KQkq - 1 14,2,1,d7b6,99,0.001,0.004449100000783801,2,Stockfish 19,1,16
+MG07,Carlsen vs. Caruana (2018) - After White's 14th move,middlegame,black,r1b1kb1r/pp1n1ppp/2ppn3/8/3P1N2/N1P2P2/PP4PP/R1B1KB1R b KQkq - 1 14,3,1,d7b6,147,0.001,0.004256000043824315,3,Stockfish 19,1,16
+MG07,Carlsen vs. Caruana (2018) - After White's 14th move,middlegame,black,r1b1kb1r/pp1n1ppp/2ppn3/8/3P1N2/N1P2P2/PP4PP/R1B1KB1R b KQkq - 1 14,4,1,d7f6,1626,0.001,0.005367900012061,4,Stockfish 19,1,16
+MG07,Carlsen vs. Caruana (2018) - After White's 14th move,middlegame,black,r1b1kb1r/pp1n1ppp/2ppn3/8/3P1N2/N1P2P2/PP4PP/R1B1KB1R b KQkq - 1 14,5,1,d7b6,1981,0.002,0.006312899990007281,5,Stockfish 19,1,16
+MG08,Carlsen vs. Caruana (2018) - After Black's 18th move,middlegame,white,r3k2r/pp3pp1/1npbb3/3p3p/3P4/2PB1P2/PPN2KPP/R1B4R w kq - 0 19,1,1,a2a4,38,0.001,0.00404769997112453,1,Stockfish 19,1,16
+MG08,Carlsen vs. Caruana (2018) - After Black's 18th move,middlegame,white,r3k2r/pp3pp1/1npbb3/3p3p/3P4/2PB1P2/PPN2KPP/R1B4R w kq - 0 19,2,1,a2a4,83,0.001,0.004666100023314357,2,Stockfish 19,1,16
+MG08,Carlsen vs. Caruana (2018) - After Black's 18th move,middlegame,white,r3k2r/pp3pp1/1npbb3/3p3p/3P4/2PB1P2/PPN2KPP/R1B4R w kq - 0 19,3,1,h2h4,249,0.001,0.004037800012156367,3,Stockfish 19,1,16
+MG08,Carlsen vs. Caruana (2018) - After Black's 18th move,middlegame,white,r3k2r/pp3pp1/1npbb3/3p3p/3P4/2PB1P2/PPN2KPP/R1B4R w kq - 0 19,4,1,h2h4,362,0.001,0.004864000016823411,4,Stockfish 19,1,16
+MG08,Carlsen vs. Caruana (2018) - After Black's 18th move,middlegame,white,r3k2r/pp3pp1/1npbb3/3p3p/3P4/2PB1P2/PPN2KPP/R1B4R w kq - 0 19,5,1,h2h4,658,0.001,0.00529410014860332,5,Stockfish 19,1,16
+MG09,Carlsen vs. Nepomniachtchi (2021) - After White's 14th move,middlegame,black,r4rk1/pb2qppp/4pn2/1pb1N3/1n6/PP3NP1/1Q2PPBP/R1B2RK1 b - - 0 14,1,1,b4d5,57,0.001,0.004085599910467863,1,Stockfish 19,1,16
+MG09,Carlsen vs. Nepomniachtchi (2021) - After White's 14th move,middlegame,black,r4rk1/pb2qppp/4pn2/1pb1N3/1n6/PP3NP1/1Q2PPBP/R1B2RK1 b - - 0 14,2,1,b4d5,107,0.001,0.004280599998310208,2,Stockfish 19,1,16
+MG09,Carlsen vs. Nepomniachtchi (2021) - After White's 14th move,middlegame,black,r4rk1/pb2qppp/4pn2/1pb1N3/1n6/PP3NP1/1Q2PPBP/R1B2RK1 b - - 0 14,3,1,b4d5,236,0.001,0.0039708002004772425,3,Stockfish 19,1,16
+MG09,Carlsen vs. Nepomniachtchi (2021) - After White's 14th move,middlegame,black,r4rk1/pb2qppp/4pn2/1pb1N3/1n6/PP3NP1/1Q2PPBP/R1B2RK1 b - - 0 14,4,1,b4c6,1010,0.001,0.004697600146755576,4,Stockfish 19,1,16
+MG09,Carlsen vs. Nepomniachtchi (2021) - After White's 14th move,middlegame,black,r4rk1/pb2qppp/4pn2/1pb1N3/1n6/PP3NP1/1Q2PPBP/R1B2RK1 b - - 0 14,5,1,b4c6,1602,0.001,0.004934599855914712,5,Stockfish 19,1,16
+MG10,Carlsen vs. Nepomniachtchi (2021) - After Black's 18th move,middlegame,white,r2r2k1/pb2qp1p/1b2pp2/1p6/3n4/PP1N1NP1/1Q2PPBP/2R2RK1 w - - 2 19,1,1,f3d4,55,0.001,0.0043287998996675014,1,Stockfish 19,1,16
+MG10,Carlsen vs. Nepomniachtchi (2021) - After Black's 18th move,middlegame,white,r2r2k1/pb2qp1p/1b2pp2/1p6/3n4/PP1N1NP1/1Q2PPBP/2R2RK1 w - - 2 19,2,1,f3d4,118,0.001,0.004420999903231859,2,Stockfish 19,1,16
+MG10,Carlsen vs. Nepomniachtchi (2021) - After Black's 18th move,middlegame,white,r2r2k1/pb2qp1p/1b2pp2/1p6/3n4/PP1N1NP1/1Q2PPBP/2R2RK1 w - - 2 19,3,1,f3d4,174,0.001,0.004581900080665946,3,Stockfish 19,1,16
+MG10,Carlsen vs. Nepomniachtchi (2021) - After Black's 18th move,middlegame,white,r2r2k1/pb2qp1p/1b2pp2/1p6/3n4/PP1N1NP1/1Q2PPBP/2R2RK1 w - - 2 19,4,1,f3d4,237,0.001,0.004387299995869398,4,Stockfish 19,1,16
+MG10,Carlsen vs. Nepomniachtchi (2021) - After Black's 18th move,middlegame,white,r2r2k1/pb2qp1p/1b2pp2/1p6/3n4/PP1N1NP1/1Q2PPBP/2R2RK1 w - - 2 19,5,1,f3d4,303,0.001,0.004612300079315901,5,Stockfish 19,1,16
+MG11,Nepomniachtchi vs. Ding (2023) - After White's 14th move,middlegame,black,r4rk1/pbq1bppp/2p1pn2/8/7Q/3B1N2/PPP2PPP/R1B2RK1 b - - 9 14,1,1,c6c5,42,0.001,0.004532300168648362,1,Stockfish 19,1,16
+MG11,Nepomniachtchi vs. Ding (2023) - After White's 14th move,middlegame,black,r4rk1/pbq1bppp/2p1pn2/8/7Q/3B1N2/PPP2PPP/R1B2RK1 b - - 9 14,2,1,c6c5,90,0.001,0.004026500042527914,2,Stockfish 19,1,16
+MG11,Nepomniachtchi vs. Ding (2023) - After White's 14th move,middlegame,black,r4rk1/pbq1bppp/2p1pn2/8/7Q/3B1N2/PPP2PPP/R1B2RK1 b - - 9 14,3,1,c6c5,151,0.001,0.004295599879696965,3,Stockfish 19,1,16
+MG11,Nepomniachtchi vs. Ding (2023) - After White's 14th move,middlegame,black,r4rk1/pbq1bppp/2p1pn2/8/7Q/3B1N2/PPP2PPP/R1B2RK1 b - - 9 14,4,1,c6c5,1075,0.001,0.004457800183445215,4,Stockfish 19,1,16
+MG11,Nepomniachtchi vs. Ding (2023) - After White's 14th move,middlegame,black,r4rk1/pbq1bppp/2p1pn2/8/7Q/3B1N2/PPP2PPP/R1B2RK1 b - - 9 14,5,1,c6c5,1190,0.001,0.005216999910771847,5,Stockfish 19,1,16
+MG12,Nepomniachtchi vs. Ding (2023) - After Black's 18th move,middlegame,white,5rk1/pb2bp1p/1q2pnp1/2p1N1B1/3r3Q/3B4/PPP2PPP/4RRK1 w - - 2 19,1,1,f2f4,71,0.001,0.003841300029307604,1,Stockfish 19,1,16
+MG12,Nepomniachtchi vs. Ding (2023) - After Black's 18th move,middlegame,white,5rk1/pb2bp1p/1q2pnp1/2p1N1B1/3r3Q/3B4/PPP2PPP/4RRK1 w - - 2 19,2,1,h4h3,176,0.001,0.0041778001468628645,2,Stockfish 19,1,16
+MG12,Nepomniachtchi vs. Ding (2023) - After Black's 18th move,middlegame,white,5rk1/pb2bp1p/1q2pnp1/2p1N1B1/3r3Q/3B4/PPP2PPP/4RRK1 w - - 2 19,3,1,h4h3,1005,0.001,0.004483200144022703,3,Stockfish 19,1,16
+MG12,Nepomniachtchi vs. Ding (2023) - After Black's 18th move,middlegame,white,5rk1/pb2bp1p/1q2pnp1/2p1N1B1/3r3Q/3B4/PPP2PPP/4RRK1 w - - 2 19,4,1,h4h3,1395,0.001,0.005349199986085296,4,Stockfish 19,1,16
+MG12,Nepomniachtchi vs. Ding (2023) - After Black's 18th move,middlegame,white,5rk1/pb2bp1p/1q2pnp1/2p1N1B1/3r3Q/3B4/PPP2PPP/4RRK1 w - - 2 19,5,1,f2f4,2736,0.002,0.0055501998867839575,5,Stockfish 19,1,16
+TA01,Hanging Piece,tactical,white,r6k/pp2r2p/4Rp1Q/3p4/8/1N1P2b1/PqP3PP/7K w - - 0 25,1,1,e6e7,46,0.001,0.003969800192862749,1,Stockfish 19,1,16
+TA01,Hanging Piece,tactical,white,r6k/pp2r2p/4Rp1Q/3p4/8/1N1P2b1/PqP3PP/7K w - - 0 25,2,1,e6e7,91,0.001,0.004767700098454952,2,Stockfish 19,1,16
+TA01,Hanging Piece,tactical,white,r6k/pp2r2p/4Rp1Q/3p4/8/1N1P2b1/PqP3PP/7K w - - 0 25,3,1,e6e7,164,0.001,0.004123899852856994,3,Stockfish 19,1,16
+TA01,Hanging Piece,tactical,white,r6k/pp2r2p/4Rp1Q/3p4/8/1N1P2b1/PqP3PP/7K w - - 0 25,4,1,e6e7,326,0.001,0.004518099827691913,4,Stockfish 19,1,16
+TA01,Hanging Piece,tactical,white,r6k/pp2r2p/4Rp1Q/3p4/8/1N1P2b1/PqP3PP/7K w - - 0 25,5,1,e6e7,604,0.001,0.004899399820715189,5,Stockfish 19,1,16
+TA02,Fork - Black,tactical,black,r4rk1/p3ppbp/Pp1q1np1/3PpbB1/2B5/2N2P2/1PPQ2PP/3RR1K1 b - - 0 18,1,1,d6c5,51,0.001,0.004368300084024668,1,Stockfish 19,1,16
+TA02,Fork - Black,tactical,black,r4rk1/p3ppbp/Pp1q1np1/3PpbB1/2B5/2N2P2/1PPQ2PP/3RR1K1 b - - 0 18,2,1,d6c5,204,0.001,0.004629200091585517,2,Stockfish 19,1,16
+TA02,Fork - Black,tactical,black,r4rk1/p3ppbp/Pp1q1np1/3PpbB1/2B5/2N2P2/1PPQ2PP/3RR1K1 b - - 0 18,3,1,d6c5,280,0.001,0.0045606999192386866,3,Stockfish 19,1,16
+TA02,Fork - Black,tactical,black,r4rk1/p3ppbp/Pp1q1np1/3PpbB1/2B5/2N2P2/1PPQ2PP/3RR1K1 b - - 0 18,4,1,d6c5,474,0.001,0.004752000095322728,4,Stockfish 19,1,16
+TA02,Fork - Black,tactical,black,r4rk1/p3ppbp/Pp1q1np1/3PpbB1/2B5/2N2P2/1PPQ2PP/3RR1K1 b - - 0 18,5,1,d6c5,630,0.001,0.004614799981936812,5,Stockfish 19,1,16
+TA03,Fork - White,tactical,white,r2qk2r/pp2ppbp/1n1p2p1/3P4/2n5/2NBBP1P/PP3P2/R2QK2R w KQkq - 0 13,1,1,d3c4,59,0.001,0.004358300007879734,1,Stockfish 19,1,16
+TA03,Fork - White,tactical,white,r2qk2r/pp2ppbp/1n1p2p1/3P4/2n5/2NBBP1P/PP3P2/R2QK2R w KQkq - 0 13,2,1,d3c4,115,0.001,0.004066199995577335,2,Stockfish 19,1,16
+TA03,Fork - White,tactical,white,r2qk2r/pp2ppbp/1n1p2p1/3P4/2n5/2NBBP1P/PP3P2/R2QK2R w KQkq - 0 13,3,1,d3c4,174,0.001,0.004445299971848726,3,Stockfish 19,1,16
+TA03,Fork - White,tactical,white,r2qk2r/pp2ppbp/1n1p2p1/3P4/2n5/2NBBP1P/PP3P2/R2QK2R w KQkq - 0 13,4,1,d3c4,258,0.001,0.004041500156745315,4,Stockfish 19,1,16
+TA03,Fork - White,tactical,white,r2qk2r/pp2ppbp/1n1p2p1/3P4/2n5/2NBBP1P/PP3P2/R2QK2R w KQkq - 0 13,5,1,d3c4,372,0.001,0.005025600083172321,5,Stockfish 19,1,16
+TA04,Hanging Piece - Black,tactical,black,3r3r/pQNk1ppp/1qnR1n2/1B6/8/8/PPP3PP/5R1K b - - 0 19,1,1,d7d6,10,0.001,0.00436159991659224,1,Stockfish 19,1,16
+TA04,Hanging Piece - Black,tactical,black,3r3r/pQNk1ppp/1qnR1n2/1B6/8/8/PPP3PP/5R1K b - - 0 19,2,1,d7d6,32,0.001,0.004075800068676472,2,Stockfish 19,1,16
+TA04,Hanging Piece - Black,tactical,black,3r3r/pQNk1ppp/1qnR1n2/1B6/8/8/PPP3PP/5R1K b - - 0 19,3,1,d7d6,58,0.001,0.004246300086379051,3,Stockfish 19,1,16
+TA04,Hanging Piece - Black,tactical,black,3r3r/pQNk1ppp/1qnR1n2/1B6/8/8/PPP3PP/5R1K b - - 0 19,4,1,d7d6,133,0.001,0.004002799978479743,4,Stockfish 19,1,16
+TA04,Hanging Piece - Black,tactical,black,3r3r/pQNk1ppp/1qnR1n2/1B6/8/8/PPP3PP/5R1K b - - 0 19,5,1,d7d6,293,0.001,0.004397300072014332,5,Stockfish 19,1,16
+TA05,Discovered Attack and Sacrifice,tactical,white,2r2rk1/pbq1bppp/8/8/2p1N3/P1Bn2P1/2Q2PBP/1R3RK1 w - - 4 24,1,1,b1b7,104,0.001,0.003951099934056401,1,Stockfish 19,1,16
+TA05,Discovered Attack and Sacrifice,tactical,white,2r2rk1/pbq1bppp/8/8/2p1N3/P1Bn2P1/2Q2PBP/1R3RK1 w - - 4 24,2,1,b1b7,154,0.001,0.00465080002322793,2,Stockfish 19,1,16
+TA05,Discovered Attack and Sacrifice,tactical,white,2r2rk1/pbq1bppp/8/8/2p1N3/P1Bn2P1/2Q2PBP/1R3RK1 w - - 4 24,3,1,b1b7,611,0.001,0.004059300059452653,3,Stockfish 19,1,16
+TA05,Discovered Attack and Sacrifice,tactical,white,2r2rk1/pbq1bppp/8/8/2p1N3/P1Bn2P1/2Q2PBP/1R3RK1 w - - 4 24,4,1,e4f6,1148,0.001,0.004775399807840586,4,Stockfish 19,1,16
+TA05,Discovered Attack and Sacrifice,tactical,white,2r2rk1/pbq1bppp/8/8/2p1N3/P1Bn2P1/2Q2PBP/1R3RK1 w - - 4 24,5,1,e4f6,1226,0.001,0.004838799824938178,5,Stockfish 19,1,16
+TA06,Interference and Kingside Attack,tactical,black,5rk1/p5p1/3bRr1p/1Pp4q/3p4/1P1Q1N2/P4PPP/4R1K1 b - - 0 22,1,1,f6f3,84,0.001,0.004448699997738004,1,Stockfish 19,1,16
+TA06,Interference and Kingside Attack,tactical,black,5rk1/p5p1/3bRr1p/1Pp4q/3p4/1P1Q1N2/P4PPP/4R1K1 b - - 0 22,2,1,f6f3,137,0.001,0.004530799807980657,2,Stockfish 19,1,16
+TA06,Interference and Kingside Attack,tactical,black,5rk1/p5p1/3bRr1p/1Pp4q/3p4/1P1Q1N2/P4PPP/4R1K1 b - - 0 22,3,1,f6f3,183,0.001,0.004797699861228466,3,Stockfish 19,1,16
+TA06,Interference and Kingside Attack,tactical,black,5rk1/p5p1/3bRr1p/1Pp4q/3p4/1P1Q1N2/P4PPP/4R1K1 b - - 0 22,4,1,f6f3,327,0.001,0.004795100074261427,4,Stockfish 19,1,16
+TA06,Interference and Kingside Attack,tactical,black,5rk1/p5p1/3bRr1p/1Pp4q/3p4/1P1Q1N2/P4PPP/4R1K1 b - - 0 22,5,1,f6f3,414,0.001,0.0053250000346452,5,Stockfish 19,1,16
+TA07,Deflection and Sacrifice,tactical,white,2r3k1/2r4p/4p1p1/1p1q1pP1/p2P1P1Q/P6R/4bB2/2R3K1 w - - 6 35,1,1,h4h7,52,0.001,0.004852500045672059,1,Stockfish 19,1,16
+TA07,Deflection and Sacrifice,tactical,white,2r3k1/2r4p/4p1p1/1p1q1pP1/p2P1P1Q/P6R/4bB2/2R3K1 w - - 6 35,2,1,h4h7,124,0.001,0.004611700074747205,2,Stockfish 19,1,16
+TA07,Deflection and Sacrifice,tactical,white,2r3k1/2r4p/4p1p1/1p1q1pP1/p2P1P1Q/P6R/4bB2/2R3K1 w - - 6 35,3,1,h4h7,289,0.001,0.004449999891221523,3,Stockfish 19,1,16
+TA07,Deflection and Sacrifice,tactical,white,2r3k1/2r4p/4p1p1/1p1q1pP1/p2P1P1Q/P6R/4bB2/2R3K1 w - - 6 35,4,1,h4h7,408,0.001,0.004811200080439448,4,Stockfish 19,1,16
+TA07,Deflection and Sacrifice,tactical,white,2r3k1/2r4p/4p1p1/1p1q1pP1/p2P1P1Q/P6R/4bB2/2R3K1 w - - 6 35,5,1,h4h7,478,0.001,0.004428400192409754,5,Stockfish 19,1,16
+TA08,Tactical Capture Sequence,tactical,black,r4rk1/pp2Bppp/2n1b3/q1pp4/8/P1Q2NP1/1PP1PP1P/2KR3R b - - 1 15,1,1,a5c3,59,0.001,0.004485400160774589,1,Stockfish 19,1,16
+TA08,Tactical Capture Sequence,tactical,black,r4rk1/pp2Bppp/2n1b3/q1pp4/8/P1Q2NP1/1PP1PP1P/2KR3R b - - 1 15,2,1,a5c3,110,0.001,0.00412449985742569,2,Stockfish 19,1,16
+TA08,Tactical Capture Sequence,tactical,black,r4rk1/pp2Bppp/2n1b3/q1pp4/8/P1Q2NP1/1PP1PP1P/2KR3R b - - 1 15,3,1,a5c3,171,0.001,0.004537499975413084,3,Stockfish 19,1,16
+TA08,Tactical Capture Sequence,tactical,black,r4rk1/pp2Bppp/2n1b3/q1pp4/8/P1Q2NP1/1PP1PP1P/2KR3R b - - 1 15,4,1,a5c3,252,0.001,0.004235799890011549,4,Stockfish 19,1,16
+TA08,Tactical Capture Sequence,tactical,black,r4rk1/pp2Bppp/2n1b3/q1pp4/8/P1Q2NP1/1PP1PP1P/2KR3R b - - 1 15,5,1,a5c3,355,0.001,0.004923900123685598,5,Stockfish 19,1,16
+EG01,Pawn Endgame - White,endgame,white,8/6p1/8/8/4P2k/5KpP/8/8 w - - 4 47,1,1,f3g2,7,0.001,0.004471799824386835,1,Stockfish 19,1,16
+EG01,Pawn Endgame - White,endgame,white,8/6p1/8/8/4P2k/5KpP/8/8 w - - 4 47,2,1,f3g2,34,0.001,0.004213100066408515,2,Stockfish 19,1,16
+EG01,Pawn Endgame - White,endgame,white,8/6p1/8/8/4P2k/5KpP/8/8 w - - 4 47,3,1,f3g2,72,0.001,0.0045200001914054155,3,Stockfish 19,1,16
+EG01,Pawn Endgame - White,endgame,white,8/6p1/8/8/4P2k/5KpP/8/8 w - - 4 47,4,1,f3g2,111,0.001,0.004058900056406856,4,Stockfish 19,1,16
+EG01,Pawn Endgame - White,endgame,white,8/6p1/8/8/4P2k/5KpP/8/8 w - - 4 47,5,1,f3g2,171,0.001,0.004881299799308181,5,Stockfish 19,1,16
+EG02,Pawn Endgame - Black,endgame,black,8/2p5/8/2pPk2p/8/3K3P/6P1/8 b - - 2 42,1,1,h5h4,9,0.001,0.0038352999836206436,1,Stockfish 19,1,16
+EG02,Pawn Endgame - Black,endgame,black,8/2p5/8/2pPk2p/8/3K3P/6P1/8 b - - 2 42,2,1,h5h4,190,0.001,0.004258000059053302,2,Stockfish 19,1,16
+EG02,Pawn Endgame - Black,endgame,black,8/2p5/8/2pPk2p/8/3K3P/6P1/8 b - - 2 42,3,1,h5h4,234,0.001,0.004334100056439638,3,Stockfish 19,1,16
+EG02,Pawn Endgame - Black,endgame,black,8/2p5/8/2pPk2p/8/3K3P/6P1/8 b - - 2 42,4,1,e5d5,658,0.001,0.004481199895963073,4,Stockfish 19,1,16
+EG02,Pawn Endgame - Black,endgame,black,8/2p5/8/2pPk2p/8/3K3P/6P1/8 b - - 2 42,5,1,h5h4,925,0.001,0.004098000004887581,5,Stockfish 19,1,16
+EG03,Rook Endgame - White,endgame,white,8/5k2/4R2p/p7/5rPK/8/7P/8 w - - 3 43,1,1,e6h6,21,0.001,0.004301399923861027,1,Stockfish 19,1,16
+EG03,Rook Endgame - White,endgame,white,8/5k2/4R2p/p7/5rPK/8/7P/8 w - - 3 43,2,1,e6h6,48,0.001,0.0037652000319212675,2,Stockfish 19,1,16
+EG03,Rook Endgame - White,endgame,white,8/5k2/4R2p/p7/5rPK/8/7P/8 w - - 3 43,3,1,e6h6,98,0.001,0.004470699932426214,3,Stockfish 19,1,16
+EG03,Rook Endgame - White,endgame,white,8/5k2/4R2p/p7/5rPK/8/7P/8 w - - 3 43,4,1,e6h6,227,0.001,0.004430499859154224,4,Stockfish 19,1,16
+EG03,Rook Endgame - White,endgame,white,8/5k2/4R2p/p7/5rPK/8/7P/8 w - - 3 43,5,1,e6h6,321,0.001,0.0054664998315274715,5,Stockfish 19,1,16
+EG04,Rook Endgame - Black,endgame,black,8/8/1p6/k7/P7/1KR4r/8/8 b - - 27 64,1,1,h3c3,21,0.001,0.004244100069627166,1,Stockfish 19,1,16
+EG04,Rook Endgame - Black,endgame,black,8/8/1p6/k7/P7/1KR4r/8/8 b - - 27 64,2,1,h3c3,73,0.001,0.004332999931648374,2,Stockfish 19,1,16
+EG04,Rook Endgame - Black,endgame,black,8/8/1p6/k7/P7/1KR4r/8/8 b - - 27 64,3,1,h3c3,100,0.001,0.004211900057271123,3,Stockfish 19,1,16
+EG04,Rook Endgame - Black,endgame,black,8/8/1p6/k7/P7/1KR4r/8/8 b - - 27 64,4,1,h3c3,126,0.001,0.004178100032731891,4,Stockfish 19,1,16
+EG04,Rook Endgame - Black,endgame,black,8/8/1p6/k7/P7/1KR4r/8/8 b - - 27 64,5,1,h3c3,179,0.001,0.004394999938085675,5,Stockfish 19,1,16
+EG05,Queen Endgame - White,endgame,white,8/6pk/7p/2pq4/3p4/5PP1/P3QK1P/8 w - - 2 41,1,1,e2e4,33,0.001,0.004153399961069226,1,Stockfish 19,1,16
+EG05,Queen Endgame - White,endgame,white,8/6pk/7p/2pq4/3p4/5PP1/P3QK1P/8 w - - 2 41,2,1,e2e4,73,0.001,0.00428579980507493,2,Stockfish 19,1,16
+EG05,Queen Endgame - White,endgame,white,8/6pk/7p/2pq4/3p4/5PP1/P3QK1P/8 w - - 2 41,3,1,e2e4,116,0.001,0.004009099910035729,3,Stockfish 19,1,16
+EG05,Queen Endgame - White,endgame,white,8/6pk/7p/2pq4/3p4/5PP1/P3QK1P/8 w - - 2 41,4,1,e2e4,180,0.001,0.004479999886825681,4,Stockfish 19,1,16
+EG05,Queen Endgame - White,endgame,white,8/6pk/7p/2pq4/3p4/5PP1/P3QK1P/8 w - - 2 41,5,1,e2e4,270,0.001,0.00417069997638464,5,Stockfish 19,1,16
+EG06,Queen Endgame - Black,endgame,black,8/1p5k/p3p1q1/3pP3/2p3PQ/2P5/PP6/2K5 b - - 4 33,1,1,g6h6,11,0.001,0.004266500007361174,1,Stockfish 19,1,16
+EG06,Queen Endgame - Black,endgame,black,8/1p5k/p3p1q1/3pP3/2p3PQ/2P5/PP6/2K5 b - - 4 33,2,1,g6h6,28,0.001,0.003914500121027231,2,Stockfish 19,1,16
+EG06,Queen Endgame - Black,endgame,black,8/1p5k/p3p1q1/3pP3/2p3PQ/2P5/PP6/2K5 b - - 4 33,3,1,g6h6,40,0.001,0.004300900036469102,3,Stockfish 19,1,16
+EG06,Queen Endgame - Black,endgame,black,8/1p5k/p3p1q1/3pP3/2p3PQ/2P5/PP6/2K5 b - - 4 33,4,1,g6h6,86,0.001,0.00440480001270771,4,Stockfish 19,1,16
+EG06,Queen Endgame - Black,endgame,black,8/1p5k/p3p1q1/3pP3/2p3PQ/2P5/PP6/2K5 b - - 4 33,5,1,g6h6,163,0.001,0.004599699983373284,5,Stockfish 19,1,16
+EG07,Knight Endgame - White,endgame,white,8/2p5/pp1p4/P2Pk2p/1PP1p2P/2n1K2P/3N4/8 w - - 0 46,1,1,b4b5,16,0.001,0.004274900071322918,1,Stockfish 19,1,16
+EG07,Knight Endgame - White,endgame,white,8/2p5/pp1p4/P2Pk2p/1PP1p2P/2n1K2P/3N4/8 w - - 0 46,2,1,b4b5,33,0.001,0.004219300113618374,2,Stockfish 19,1,16
+EG07,Knight Endgame - White,endgame,white,8/2p5/pp1p4/P2Pk2p/1PP1p2P/2n1K2P/3N4/8 w - - 0 46,3,1,b4b5,67,0.001,0.003954599844291806,3,Stockfish 19,1,16
+EG07,Knight Endgame - White,endgame,white,8/2p5/pp1p4/P2Pk2p/1PP1p2P/2n1K2P/3N4/8 w - - 0 46,4,1,b4b5,142,0.001,0.004722399869933724,4,Stockfish 19,1,16
+EG07,Knight Endgame - White,endgame,white,8/2p5/pp1p4/P2Pk2p/1PP1p2P/2n1K2P/3N4/8 w - - 0 46,5,1,b4b5,391,0.001,0.00452479999512434,5,Stockfish 19,1,16
+EG08,Bishop Endgame - Black,endgame,black,5k2/4bB2/4P3/2p2P2/2b5/8/p7/B6K b - - 5 48,1,1,e7g5,19,0.001,0.003918499918654561,1,Stockfish 19,1,16
+EG08,Bishop Endgame - Black,endgame,black,5k2/4bB2/4P3/2p2P2/2b5/8/p7/B6K b - - 5 48,2,1,e7g5,427,0.001,0.004764899844303727,2,Stockfish 19,1,16
+EG08,Bishop Endgame - Black,endgame,black,5k2/4bB2/4P3/2p2P2/2b5/8/p7/B6K b - - 5 48,3,1,c4d5,842,0.001,0.0043524999637156725,3,Stockfish 19,1,16
+EG08,Bishop Endgame - Black,endgame,black,5k2/4bB2/4P3/2p2P2/2b5/8/p7/B6K b - - 5 48,4,1,e7g5,974,0.001,0.004663300001993775,4,Stockfish 19,1,16
+EG08,Bishop Endgame - Black,endgame,black,5k2/4bB2/4P3/2p2P2/2b5/8/p7/B6K b - - 5 48,5,1,e7g5,1139,0.001,0.004903499968349934,5,Stockfish 19,1,16
+MT01,Mate in One - White,mate,white,6k1/p1p3pp/4N3/1p6/2q1r1n1/2B5/PP4PP/3R1R1K w - - 0 29,1,1,d1d8,44,0.001,0.0043397999834269285,1,Stockfish 19,1,16
+MT01,Mate in One - White,mate,white,6k1/p1p3pp/4N3/1p6/2q1r1n1/2B5/PP4PP/3R1R1K w - - 0 29,2,1,d1d8,88,0.001,0.003874200163409114,2,Stockfish 19,1,16
+MT01,Mate in One - White,mate,white,6k1/p1p3pp/4N3/1p6/2q1r1n1/2B5/PP4PP/3R1R1K w - - 0 29,3,1,d1d8,132,0.001,0.004169699968770146,3,Stockfish 19,1,16
+MT01,Mate in One - White,mate,white,6k1/p1p3pp/4N3/1p6/2q1r1n1/2B5/PP4PP/3R1R1K w - - 0 29,4,1,d1d8,176,0.001,0.003907199949026108,4,Stockfish 19,1,16
+MT01,Mate in One - White,mate,white,6k1/p1p3pp/4N3/1p6/2q1r1n1/2B5/PP4PP/3R1R1K w - - 0 29,5,1,d1d8,220,0.001,0.004291600082069635,5,Stockfish 19,1,16
+MT02,Mate in One - Black,mate,black,r4rk1/pp3ppp/8/2bqp2Q/3N4/P2Bn2P/1PPN1P2/R1B2RK1 b - - 0 15,1,1,d5g2,77,0.001,0.004036499885842204,1,Stockfish 19,1,16
+MT02,Mate in One - Black,mate,black,r4rk1/pp3ppp/8/2bqp2Q/3N4/P2Bn2P/1PPN1P2/R1B2RK1 b - - 0 15,2,1,d5g2,123,0.001,0.004293099977076054,2,Stockfish 19,1,16
+MT02,Mate in One - Black,mate,black,r4rk1/pp3ppp/8/2bqp2Q/3N4/P2Bn2P/1PPN1P2/R1B2RK1 b - - 0 15,3,1,d5g2,169,0.001,0.004015800077468157,3,Stockfish 19,1,16
+MT02,Mate in One - Black,mate,black,r4rk1/pp3ppp/8/2bqp2Q/3N4/P2Bn2P/1PPN1P2/R1B2RK1 b - - 0 15,4,1,d5g2,215,0.001,0.00427879998460412,4,Stockfish 19,1,16
+MT02,Mate in One - Black,mate,black,r4rk1/pp3ppp/8/2bqp2Q/3N4/P2Bn2P/1PPN1P2/R1B2RK1 b - - 0 15,5,1,d5g2,261,0.001,0.004008800024166703,5,Stockfish 19,1,16
+MT03,Back-Rank Mate in Two - White,mate,white,6k1/5ppp/r1p5/p1n1rP2/8/2P2N1P/2P3P1/3R2K1 w - - 0 22,1,1,d1d8,33,0.001,0.004610199946910143,1,Stockfish 19,1,16
+MT03,Back-Rank Mate in Two - White,mate,white,6k1/5ppp/r1p5/p1n1rP2/8/2P2N1P/2P3P1/3R2K1 w - - 0 22,2,1,d1d8,92,0.001,0.004414200084283948,2,Stockfish 19,1,16
+MT03,Back-Rank Mate in Two - White,mate,white,6k1/5ppp/r1p5/p1n1rP2/8/2P2N1P/2P3P1/3R2K1 w - - 0 22,3,1,d1d8,146,0.001,0.004269900033250451,3,Stockfish 19,1,16
+MT03,Back-Rank Mate in Two - White,mate,white,6k1/5ppp/r1p5/p1n1rP2/8/2P2N1P/2P3P1/3R2K1 w - - 0 22,4,1,d1d8,192,0.001,0.0044710999354720116,4,Stockfish 19,1,16
+MT03,Back-Rank Mate in Two - White,mate,white,6k1/5ppp/r1p5/p1n1rP2/8/2P2N1P/2P3P1/3R2K1 w - - 0 22,5,1,d1d8,236,0.001,0.004062799969688058,5,Stockfish 19,1,16
+MT04,Opera Mate in Two - Black,mate,black,4r3/1k6/pp3P2/1b5p/3R1p2/P1R2P2/1P4PP/6K1 b - - 0 35,1,1,e8e1,29,0.001,0.004457500064745545,1,Stockfish 19,1,16
+MT04,Opera Mate in Two - Black,mate,black,4r3/1k6/pp3P2/1b5p/3R1p2/P1R2P2/1P4PP/6K1 b - - 0 35,2,1,e8e1,56,0.001,0.004172999877482653,2,Stockfish 19,1,16
+MT04,Opera Mate in Two - Black,mate,black,4r3/1k6/pp3P2/1b5p/3R1p2/P1R2P2/1P4PP/6K1 b - - 0 35,3,1,e8e1,113,0.001,0.004363900050520897,3,Stockfish 19,1,16
+MT04,Opera Mate in Two - Black,mate,black,4r3/1k6/pp3P2/1b5p/3R1p2/P1R2P2/1P4PP/6K1 b - - 0 35,4,1,e8e1,160,0.001,0.004070699913427234,4,Stockfish 19,1,16
+MT04,Opera Mate in Two - Black,mate,black,4r3/1k6/pp3P2/1b5p/3R1p2/P1R2P2/1P4PP/6K1 b - - 0 35,5,1,e8e1,200,0.001,0.004651899915188551,5,Stockfish 19,1,16
+OP01,Starting Position,opening,white,rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1,1,2,d2d4,20,0.001,0.0044142999686300755,1,Stockfish 19,1,16
+OP01,Starting Position,opening,white,rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1,2,2,e2e4,148,0.001,0.004632599884644151,2,Stockfish 19,1,16
+OP01,Starting Position,opening,white,rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1,3,2,e2e4,1128,0.001,0.005618899827823043,3,Stockfish 19,1,16
+OP01,Starting Position,opening,white,rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1,4,2,e2e4,1262,0.001,0.005081000039353967,4,Stockfish 19,1,16
+OP01,Starting Position,opening,white,rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1,5,2,e2e4,1692,0.002,0.005713399965316057,5,Stockfish 19,1,16
+OP02,King's Pawn Opening,opening,black,rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1,1,2,e7e5,22,0.001,0.003980500157922506,1,Stockfish 19,1,16
+OP02,King's Pawn Opening,opening,black,rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1,2,2,e7e5,48,0.001,0.00427610008046031,2,Stockfish 19,1,16
+OP02,King's Pawn Opening,opening,black,rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1,3,2,c7c5,585,0.001,0.0044064000248909,3,Stockfish 19,1,16
+OP02,King's Pawn Opening,opening,black,rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1,4,2,c7c5,702,0.001,0.004526000004261732,4,Stockfish 19,1,16
+OP02,King's Pawn Opening,opening,black,rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1,5,2,c7c5,1046,0.001,0.004955000011250377,5,Stockfish 19,1,16
+OP03,Sicilian Defense,opening,white,rnbqkbnr/pp1ppppp/8/2p5/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2,1,2,g1f3,32,0.001,0.003814800176769495,1,Stockfish 19,1,16
+OP03,Sicilian Defense,opening,white,rnbqkbnr/pp1ppppp/8/2p5/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2,2,2,g1f3,172,0.001,0.004250699887052178,2,Stockfish 19,1,16
+OP03,Sicilian Defense,opening,white,rnbqkbnr/pp1ppppp/8/2p5/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2,3,2,g1f3,232,0.001,0.004041000036522746,3,Stockfish 19,1,16
+OP03,Sicilian Defense,opening,white,rnbqkbnr/pp1ppppp/8/2p5/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2,4,2,g1f3,1320,0.001,0.005222500069066882,4,Stockfish 19,1,16
+OP03,Sicilian Defense,opening,white,rnbqkbnr/pp1ppppp/8/2p5/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2,5,2,c2c3,1549,0.002,0.00518140010535717,5,Stockfish 19,1,16
+OP04,French Defense: Normal Variation,opening,black,rnbqkbnr/pppp1ppp/4p3/8/3PP3/8/PPP2PPP/RNBQKBNR b KQkq - 0 2,1,2,d7d5,39,0.001,0.00422720005735755,1,Stockfish 19,1,16
+OP04,French Defense: Normal Variation,opening,black,rnbqkbnr/pppp1ppp/4p3/8/3PP3/8/PPP2PPP/RNBQKBNR b KQkq - 0 2,2,2,d7d5,89,0.001,0.004362199921160936,2,Stockfish 19,1,16
+OP04,French Defense: Normal Variation,opening,black,rnbqkbnr/pppp1ppp/4p3/8/3PP3/8/PPP2PPP/RNBQKBNR b KQkq - 0 2,3,2,c7c5,238,0.001,0.004175399895757437,3,Stockfish 19,1,16
+OP04,French Defense: Normal Variation,opening,black,rnbqkbnr/pppp1ppp/4p3/8/3PP3/8/PPP2PPP/RNBQKBNR b KQkq - 0 2,4,2,d7d5,428,0.001,0.00463879993185401,4,Stockfish 19,1,16
+OP04,French Defense: Normal Variation,opening,black,rnbqkbnr/pppp1ppp/4p3/8/3PP3/8/PPP2PPP/RNBQKBNR b KQkq - 0 2,5,2,d7d5,945,0.001,0.004822200164198875,5,Stockfish 19,1,16
+OP05,Queen's Gambit,opening,black,rnbqkbnr/ppp1pppp/8/3p4/2PP4/8/PP2PPPP/RNBQKBNR b KQkq - 0 2,1,2,d5c4,30,0.001,0.004260099958628416,1,Stockfish 19,1,16
+OP05,Queen's Gambit,opening,black,rnbqkbnr/ppp1pppp/8/3p4/2PP4/8/PP2PPPP/RNBQKBNR b KQkq - 0 2,2,2,d5c4,186,0.001,0.003962700022384524,2,Stockfish 19,1,16
+OP05,Queen's Gambit,opening,black,rnbqkbnr/ppp1pppp/8/3p4/2PP4/8/PP2PPPP/RNBQKBNR b KQkq - 0 2,3,2,e7e6,846,0.001,0.004879799904301763,3,Stockfish 19,1,16
+OP05,Queen's Gambit,opening,black,rnbqkbnr/ppp1pppp/8/3p4/2PP4/8/PP2PPPP/RNBQKBNR b KQkq - 0 2,4,2,e7e6,1019,0.001,0.004988800035789609,4,Stockfish 19,1,16
+OP05,Queen's Gambit,opening,black,rnbqkbnr/ppp1pppp/8/3p4/2PP4/8/PP2PPPP/RNBQKBNR b KQkq - 0 2,5,2,d5c4,3962,0.003,0.006954000098630786,5,Stockfish 19,1,16
+OP06,Italian Game: Giuoco Piano,opening,white,r1bqk1nr/pppp1ppp/2n5/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4,1,2,e1g1,36,0.001,0.004160899901762605,1,Stockfish 19,1,16
+OP06,Italian Game: Giuoco Piano,opening,white,r1bqk1nr/pppp1ppp/2n5/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4,2,2,c2c3,134,0.001,0.0045108001213520765,2,Stockfish 19,1,16
+OP06,Italian Game: Giuoco Piano,opening,white,r1bqk1nr/pppp1ppp/2n5/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4,3,2,c2c3,470,0.001,0.004918599966913462,3,Stockfish 19,1,16
+OP06,Italian Game: Giuoco Piano,opening,white,r1bqk1nr/pppp1ppp/2n5/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4,4,2,c2c3,569,0.001,0.0050125999841839075,4,Stockfish 19,1,16
+OP06,Italian Game: Giuoco Piano,opening,white,r1bqk1nr/pppp1ppp/2n5/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4,5,2,c2c3,725,0.001,0.005161399953067303,5,Stockfish 19,1,16
+OP07,Ruy Lopez,opening,black,r1bqkbnr/pppp1ppp/2n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3,1,2,g8f6,52,0.001,0.004142099991440773,1,Stockfish 19,1,16
+OP07,Ruy Lopez,opening,black,r1bqkbnr/pppp1ppp/2n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3,2,2,g8f6,97,0.001,0.004230199847370386,2,Stockfish 19,1,16
+OP07,Ruy Lopez,opening,black,r1bqkbnr/pppp1ppp/2n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3,3,2,g8f6,155,0.001,0.003966100048273802,3,Stockfish 19,1,16
+OP07,Ruy Lopez,opening,black,r1bqkbnr/pppp1ppp/2n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3,4,2,g8e7,1271,0.001,0.005453499965369701,4,Stockfish 19,1,16
+OP07,Ruy Lopez,opening,black,r1bqkbnr/pppp1ppp/2n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3,5,2,g8e7,1541,0.001,0.0053189999889582396,5,Stockfish 19,1,16
+OP08,King's Indian Defense,opening,white,rnbqk2r/ppppppbp/5np1/8/2PP4/2N5/PP2PPPP/R1BQKBNR w KQkq - 2 4,1,2,e2e4,33,0.001,0.004440199816599488,1,Stockfish 19,1,16
+OP08,King's Indian Defense,opening,white,rnbqk2r/ppppppbp/5np1/8/2PP4/2N5/PP2PPPP/R1BQKBNR w KQkq - 2 4,2,2,e2e4,73,0.001,0.004197799833491445,2,Stockfish 19,1,16
+OP08,King's Indian Defense,opening,white,rnbqk2r/ppppppbp/5np1/8/2PP4/2N5/PP2PPPP/R1BQKBNR w KQkq - 2 4,3,2,e2e4,710,0.001,0.004505400080233812,3,Stockfish 19,1,16
+OP08,King's Indian Defense,opening,white,rnbqk2r/ppppppbp/5np1/8/2PP4/2N5/PP2PPPP/R1BQKBNR w KQkq - 2 4,4,2,e2e4,1346,0.001,0.005327499937266111,4,Stockfish 19,1,16
+OP08,King's Indian Defense,opening,white,rnbqk2r/ppppppbp/5np1/8/2PP4/2N5/PP2PPPP/R1BQKBNR w KQkq - 2 4,5,2,e2e4,3067,0.001,0.0056084999814629555,5,Stockfish 19,1,16
+MG01,Fischer vs. Spassky (1972) - After White's 14th move,middlegame,black,rnr3k1/p3qpp1/1p2b2p/1Bpp4/3P4/Q3PN2/PP3PPP/2R1K2R b K - 3 14,1,2,a7a6,61,0.001,0.004422400146722794,1,Stockfish 19,1,16
+MG01,Fischer vs. Spassky (1972) - After White's 14th move,middlegame,black,rnr3k1/p3qpp1/1p2b2p/1Bpp4/3P4/Q3PN2/PP3PPP/2R1K2R b K - 3 14,2,2,a7a6,106,0.001,0.004428200190886855,2,Stockfish 19,1,16
+MG01,Fischer vs. Spassky (1972) - After White's 14th move,middlegame,black,rnr3k1/p3qpp1/1p2b2p/1Bpp4/3P4/Q3PN2/PP3PPP/2R1K2R b K - 3 14,3,2,b8d7,698,0.001,0.004600499989464879,3,Stockfish 19,1,16
+MG01,Fischer vs. Spassky (1972) - After White's 14th move,middlegame,black,rnr3k1/p3qpp1/1p2b2p/1Bpp4/3P4/Q3PN2/PP3PPP/2R1K2R b K - 3 14,4,2,b8d7,2523,0.002,0.00631309999153018,4,Stockfish 19,1,16
+MG01,Fischer vs. Spassky (1972) - After White's 14th move,middlegame,black,rnr3k1/p3qpp1/1p2b2p/1Bpp4/3P4/Q3PN2/PP3PPP/2R1K2R b K - 3 14,5,2,b8d7,4446,0.004,0.00810470012947917,5,Stockfish 19,1,16
+MG02,Fischer vs. Spassky (1972) - After Black's 18th move,middlegame,white,2r2qk1/r2n1pp1/p3b2p/2pp4/3N4/Q3P3/PP2BPPP/2R2RK1 w - - 6 19,1,2,d4e6,67,0.001,0.004152200184762478,1,Stockfish 19,1,16
+MG02,Fischer vs. Spassky (1972) - After Black's 18th move,middlegame,white,2r2qk1/r2n1pp1/p3b2p/2pp4/3N4/Q3P3/PP2BPPP/2R2RK1 w - - 6 19,2,2,d4e6,203,0.001,0.004611300071701407,2,Stockfish 19,1,16
+MG02,Fischer vs. Spassky (1972) - After Black's 18th move,middlegame,white,2r2qk1/r2n1pp1/p3b2p/2pp4/3N4/Q3P3/PP2BPPP/2R2RK1 w - - 6 19,3,2,d4e6,266,0.001,0.004124299855902791,3,Stockfish 19,1,16
+MG02,Fischer vs. Spassky (1972) - After Black's 18th move,middlegame,white,2r2qk1/r2n1pp1/p3b2p/2pp4/3N4/Q3P3/PP2BPPP/2R2RK1 w - - 6 19,4,2,d4e6,983,0.001,0.005384099902585149,4,Stockfish 19,1,16
+MG02,Fischer vs. Spassky (1972) - After Black's 18th move,middlegame,white,2r2qk1/r2n1pp1/p3b2p/2pp4/3N4/Q3P3/PP2BPPP/2R2RK1 w - - 6 19,5,2,d4e6,1220,0.001,0.005620300071313977,5,Stockfish 19,1,16
+MG03,Anand vs. Carlsen (2013) - After White's 14th move,middlegame,black,r1bq1rk1/p4ppp/5n2/1p1p4/2pP2P1/PnP1PPN1/R5BP/2BQ1RK1 b - - 1 14,1,2,b3c1,44,0.001,0.004144799895584583,1,Stockfish 19,1,16
+MG03,Anand vs. Carlsen (2013) - After White's 14th move,middlegame,black,r1bq1rk1/p4ppp/5n2/1p1p4/2pP2P1/PnP1PPN1/R5BP/2BQ1RK1 b - - 1 14,2,2,b3c1,93,0.001,0.004580900073051453,2,Stockfish 19,1,16
+MG03,Anand vs. Carlsen (2013) - After White's 14th move,middlegame,black,r1bq1rk1/p4ppp/5n2/1p1p4/2pP2P1/PnP1PPN1/R5BP/2BQ1RK1 b - - 1 14,3,2,b3c1,138,0.001,0.004058700054883957,3,Stockfish 19,1,16
+MG03,Anand vs. Carlsen (2013) - After White's 14th move,middlegame,black,r1bq1rk1/p4ppp/5n2/1p1p4/2pP2P1/PnP1PPN1/R5BP/2BQ1RK1 b - - 1 14,4,2,a7a5,1378,0.001,0.005176099948585033,4,Stockfish 19,1,16
+MG03,Anand vs. Carlsen (2013) - After White's 14th move,middlegame,black,r1bq1rk1/p4ppp/5n2/1p1p4/2pP2P1/PnP1PPN1/R5BP/2BQ1RK1 b - - 1 14,5,2,b3c1,2101,0.002,0.006317599909380078,5,Stockfish 19,1,16
+MG04,Anand vs. Carlsen (2013) - After Black's 18th move,middlegame,white,2bq1rk1/2n2ppp/r7/pp1pP1P1/2pP4/P1P2PN1/R5BP/2Q2RK1 w - - 1 19,1,2,f3f4,33,0.001,0.004341399995610118,1,Stockfish 19,1,16
+MG04,Anand vs. Carlsen (2013) - After Black's 18th move,middlegame,white,2bq1rk1/2n2ppp/r7/pp1pP1P1/2pP4/P1P2PN1/R5BP/2Q2RK1 w - - 1 19,2,2,f3f4,357,0.001,0.004288699943572283,2,Stockfish 19,1,16
+MG04,Anand vs. Carlsen (2013) - After Black's 18th move,middlegame,white,2bq1rk1/2n2ppp/r7/pp1pP1P1/2pP4/P1P2PN1/R5BP/2Q2RK1 w - - 1 19,3,2,f3f4,418,0.001,0.004229499958455563,3,Stockfish 19,1,16
+MG04,Anand vs. Carlsen (2013) - After Black's 18th move,middlegame,white,2bq1rk1/2n2ppp/r7/pp1pP1P1/2pP4/P1P2PN1/R5BP/2Q2RK1 w - - 1 19,4,2,f3f4,523,0.001,0.004380000056698918,4,Stockfish 19,1,16
+MG04,Anand vs. Carlsen (2013) - After Black's 18th move,middlegame,white,2bq1rk1/2n2ppp/r7/pp1pP1P1/2pP4/P1P2PN1/R5BP/2Q2RK1 w - - 1 19,5,2,f3f4,647,0.001,0.004071200033649802,5,Stockfish 19,1,16
+MG05,Carlsen vs. Karjakin (2016) - After White's 14th move,middlegame,black,r1b2rk1/ppp2pp1/2np1q1p/1B2p3/4P3/2PPNNPn/PP3P1P/R2Q1R1K b - - 2 14,1,2,c6e7,45,0.001,0.004015600075945258,1,Stockfish 19,1,16
+MG05,Carlsen vs. Karjakin (2016) - After White's 14th move,middlegame,black,r1b2rk1/ppp2pp1/2np1q1p/1B2p3/4P3/2PPNNPn/PP3P1P/R2Q1R1K b - - 2 14,2,2,c6e7,87,0.001,0.004023400135338306,2,Stockfish 19,1,16
+MG05,Carlsen vs. Karjakin (2016) - After White's 14th move,middlegame,black,r1b2rk1/ppp2pp1/2np1q1p/1B2p3/4P3/2PPNNPn/PP3P1P/R2Q1R1K b - - 2 14,3,2,c6e7,629,0.001,0.0048605999909341335,3,Stockfish 19,1,16
+MG05,Carlsen vs. Karjakin (2016) - After White's 14th move,middlegame,black,r1b2rk1/ppp2pp1/2np1q1p/1B2p3/4P3/2PPNNPn/PP3P1P/R2Q1R1K b - - 2 14,4,2,c6e7,1419,0.001,0.005630800034850836,4,Stockfish 19,1,16
+MG05,Carlsen vs. Karjakin (2016) - After White's 14th move,middlegame,black,r1b2rk1/ppp2pp1/2np1q1p/1B2p3/4P3/2PPNNPn/PP3P1P/R2Q1R1K b - - 2 14,5,2,c6e7,1665,0.002,0.005101799964904785,5,Stockfish 19,1,16
+MG06,Carlsen vs. Karjakin (2016) - After Black's 18th move,middlegame,white,r4rk1/1p3pp1/2ppbqnp/p3p3/P3P3/1BPPNNPn/1P2QP1P/R4R1K w - - 1 19,1,2,f3d2,53,0.001,0.004203099990263581,1,Stockfish 19,1,16
+MG06,Carlsen vs. Karjakin (2016) - After Black's 18th move,middlegame,white,r4rk1/1p3pp1/2ppbqnp/p3p3/P3P3/1BPPNNPn/1P2QP1P/R4R1K w - - 1 19,2,2,f3d2,102,0.001,0.004380800062790513,2,Stockfish 19,1,16
+MG06,Carlsen vs. Karjakin (2016) - After Black's 18th move,middlegame,white,r4rk1/1p3pp1/2ppbqnp/p3p3/P3P3/1BPPNNPn/1P2QP1P/R4R1K w - - 1 19,3,2,f3d2,197,0.001,0.004666700027883053,3,Stockfish 19,1,16
+MG06,Carlsen vs. Karjakin (2016) - After Black's 18th move,middlegame,white,r4rk1/1p3pp1/2ppbqnp/p3p3/P3P3/1BPPNNPn/1P2QP1P/R4R1K w - - 1 19,4,2,f3d2,280,0.001,0.004650300135836005,4,Stockfish 19,1,16
+MG06,Carlsen vs. Karjakin (2016) - After Black's 18th move,middlegame,white,r4rk1/1p3pp1/2ppbqnp/p3p3/P3P3/1BPPNNPn/1P2QP1P/R4R1K w - - 1 19,5,2,f3d2,435,0.001,0.004267399897798896,5,Stockfish 19,1,16
+MG07,Carlsen vs. Caruana (2018) - After White's 14th move,middlegame,black,r1b1kb1r/pp1n1ppp/2ppn3/8/3P1N2/N1P2P2/PP4PP/R1B1KB1R b KQkq - 1 14,1,2,d7b6,61,0.001,0.004099500132724643,1,Stockfish 19,1,16
+MG07,Carlsen vs. Caruana (2018) - After White's 14th move,middlegame,black,r1b1kb1r/pp1n1ppp/2ppn3/8/3P1N2/N1P2P2/PP4PP/R1B1KB1R b KQkq - 1 14,2,2,d7b6,99,0.001,0.004038400016725063,2,Stockfish 19,1,16
+MG07,Carlsen vs. Caruana (2018) - After White's 14th move,middlegame,black,r1b1kb1r/pp1n1ppp/2ppn3/8/3P1N2/N1P2P2/PP4PP/R1B1KB1R b KQkq - 1 14,3,2,d7b6,147,0.001,0.004362699808552861,3,Stockfish 19,1,16
+MG07,Carlsen vs. Caruana (2018) - After White's 14th move,middlegame,black,r1b1kb1r/pp1n1ppp/2ppn3/8/3P1N2/N1P2P2/PP4PP/R1B1KB1R b KQkq - 1 14,4,2,d7f6,1626,0.002,0.005207299953326583,4,Stockfish 19,1,16
+MG07,Carlsen vs. Caruana (2018) - After White's 14th move,middlegame,black,r1b1kb1r/pp1n1ppp/2ppn3/8/3P1N2/N1P2P2/PP4PP/R1B1KB1R b KQkq - 1 14,5,2,d7b6,1981,0.001,0.005513000069186091,5,Stockfish 19,1,16
+MG08,Carlsen vs. Caruana (2018) - After Black's 18th move,middlegame,white,r3k2r/pp3pp1/1npbb3/3p3p/3P4/2PB1P2/PPN2KPP/R1B4R w kq - 0 19,1,2,a2a4,38,0.001,0.0041531000752002,1,Stockfish 19,1,16
+MG08,Carlsen vs. Caruana (2018) - After Black's 18th move,middlegame,white,r3k2r/pp3pp1/1npbb3/3p3p/3P4/2PB1P2/PPN2KPP/R1B4R w kq - 0 19,2,2,a2a4,83,0.001,0.0041241999715566635,2,Stockfish 19,1,16
+MG08,Carlsen vs. Caruana (2018) - After Black's 18th move,middlegame,white,r3k2r/pp3pp1/1npbb3/3p3p/3P4/2PB1P2/PPN2KPP/R1B4R w kq - 0 19,3,2,h2h4,249,0.001,0.004327300004661083,3,Stockfish 19,1,16
+MG08,Carlsen vs. Caruana (2018) - After Black's 18th move,middlegame,white,r3k2r/pp3pp1/1npbb3/3p3p/3P4/2PB1P2/PPN2KPP/R1B4R w kq - 0 19,4,2,h2h4,362,0.001,0.004648500122129917,4,Stockfish 19,1,16
+MG08,Carlsen vs. Caruana (2018) - After Black's 18th move,middlegame,white,r3k2r/pp3pp1/1npbb3/3p3p/3P4/2PB1P2/PPN2KPP/R1B4R w kq - 0 19,5,2,h2h4,658,0.001,0.0055339999962598085,5,Stockfish 19,1,16
+MG09,Carlsen vs. Nepomniachtchi (2021) - After White's 14th move,middlegame,black,r4rk1/pb2qppp/4pn2/1pb1N3/1n6/PP3NP1/1Q2PPBP/R1B2RK1 b - - 0 14,1,2,b4d5,57,0.001,0.004085100023075938,1,Stockfish 19,1,16
+MG09,Carlsen vs. Nepomniachtchi (2021) - After White's 14th move,middlegame,black,r4rk1/pb2qppp/4pn2/1pb1N3/1n6/PP3NP1/1Q2PPBP/R1B2RK1 b - - 0 14,2,2,b4d5,107,0.001,0.00476950011216104,2,Stockfish 19,1,16
+MG09,Carlsen vs. Nepomniachtchi (2021) - After White's 14th move,middlegame,black,r4rk1/pb2qppp/4pn2/1pb1N3/1n6/PP3NP1/1Q2PPBP/R1B2RK1 b - - 0 14,3,2,b4d5,236,0.001,0.004400100093334913,3,Stockfish 19,1,16
+MG09,Carlsen vs. Nepomniachtchi (2021) - After White's 14th move,middlegame,black,r4rk1/pb2qppp/4pn2/1pb1N3/1n6/PP3NP1/1Q2PPBP/R1B2RK1 b - - 0 14,4,2,b4c6,1010,0.001,0.004742800025269389,4,Stockfish 19,1,16
+MG09,Carlsen vs. Nepomniachtchi (2021) - After White's 14th move,middlegame,black,r4rk1/pb2qppp/4pn2/1pb1N3/1n6/PP3NP1/1Q2PPBP/R1B2RK1 b - - 0 14,5,2,b4c6,1602,0.002,0.005094400141388178,5,Stockfish 19,1,16
+MG10,Carlsen vs. Nepomniachtchi (2021) - After Black's 18th move,middlegame,white,r2r2k1/pb2qp1p/1b2pp2/1p6/3n4/PP1N1NP1/1Q2PPBP/2R2RK1 w - - 2 19,1,2,f3d4,55,0.001,0.00396159989759326,1,Stockfish 19,1,16
+MG10,Carlsen vs. Nepomniachtchi (2021) - After Black's 18th move,middlegame,white,r2r2k1/pb2qp1p/1b2pp2/1p6/3n4/PP1N1NP1/1Q2PPBP/2R2RK1 w - - 2 19,2,2,f3d4,118,0.001,0.004242300055921078,2,Stockfish 19,1,16
+MG10,Carlsen vs. Nepomniachtchi (2021) - After Black's 18th move,middlegame,white,r2r2k1/pb2qp1p/1b2pp2/1p6/3n4/PP1N1NP1/1Q2PPBP/2R2RK1 w - - 2 19,3,2,f3d4,174,0.001,0.004128000000491738,3,Stockfish 19,1,16
+MG10,Carlsen vs. Nepomniachtchi (2021) - After Black's 18th move,middlegame,white,r2r2k1/pb2qp1p/1b2pp2/1p6/3n4/PP1N1NP1/1Q2PPBP/2R2RK1 w - - 2 19,4,2,f3d4,237,0.001,0.004753800109028816,4,Stockfish 19,1,16
+MG10,Carlsen vs. Nepomniachtchi (2021) - After Black's 18th move,middlegame,white,r2r2k1/pb2qp1p/1b2pp2/1p6/3n4/PP1N1NP1/1Q2PPBP/2R2RK1 w - - 2 19,5,2,f3d4,303,0.001,0.004547099815681577,5,Stockfish 19,1,16
+MG11,Nepomniachtchi vs. Ding (2023) - After White's 14th move,middlegame,black,r4rk1/pbq1bppp/2p1pn2/8/7Q/3B1N2/PPP2PPP/R1B2RK1 b - - 9 14,1,2,c6c5,42,0.001,0.004325200105085969,1,Stockfish 19,1,16
+MG11,Nepomniachtchi vs. Ding (2023) - After White's 14th move,middlegame,black,r4rk1/pbq1bppp/2p1pn2/8/7Q/3B1N2/PPP2PPP/R1B2RK1 b - - 9 14,2,2,c6c5,90,0.001,0.003964700037613511,2,Stockfish 19,1,16
+MG11,Nepomniachtchi vs. Ding (2023) - After White's 14th move,middlegame,black,r4rk1/pbq1bppp/2p1pn2/8/7Q/3B1N2/PPP2PPP/R1B2RK1 b - - 9 14,3,2,c6c5,151,0.001,0.004289599834010005,3,Stockfish 19,1,16
+MG11,Nepomniachtchi vs. Ding (2023) - After White's 14th move,middlegame,black,r4rk1/pbq1bppp/2p1pn2/8/7Q/3B1N2/PPP2PPP/R1B2RK1 b - - 9 14,4,2,c6c5,1075,0.001,0.004460399970412254,4,Stockfish 19,1,16
+MG11,Nepomniachtchi vs. Ding (2023) - After White's 14th move,middlegame,black,r4rk1/pbq1bppp/2p1pn2/8/7Q/3B1N2/PPP2PPP/R1B2RK1 b - - 9 14,5,2,c6c5,1190,0.001,0.004994200076907873,5,Stockfish 19,1,16
+MG12,Nepomniachtchi vs. Ding (2023) - After Black's 18th move,middlegame,white,5rk1/pb2bp1p/1q2pnp1/2p1N1B1/3r3Q/3B4/PPP2PPP/4RRK1 w - - 2 19,1,2,f2f4,71,0.001,0.004529800033196807,1,Stockfish 19,1,16
+MG12,Nepomniachtchi vs. Ding (2023) - After Black's 18th move,middlegame,white,5rk1/pb2bp1p/1q2pnp1/2p1N1B1/3r3Q/3B4/PPP2PPP/4RRK1 w - - 2 19,2,2,h4h3,176,0.001,0.004006499890238047,2,Stockfish 19,1,16
+MG12,Nepomniachtchi vs. Ding (2023) - After Black's 18th move,middlegame,white,5rk1/pb2bp1p/1q2pnp1/2p1N1B1/3r3Q/3B4/PPP2PPP/4RRK1 w - - 2 19,3,2,h4h3,1005,0.001,0.004530699923634529,3,Stockfish 19,1,16
+MG12,Nepomniachtchi vs. Ding (2023) - After Black's 18th move,middlegame,white,5rk1/pb2bp1p/1q2pnp1/2p1N1B1/3r3Q/3B4/PPP2PPP/4RRK1 w - - 2 19,4,2,h4h3,1395,0.001,0.00448919995687902,4,Stockfish 19,1,16
+MG12,Nepomniachtchi vs. Ding (2023) - After Black's 18th move,middlegame,white,5rk1/pb2bp1p/1q2pnp1/2p1N1B1/3r3Q/3B4/PPP2PPP/4RRK1 w - - 2 19,5,2,f2f4,2736,0.001,0.005262000020593405,5,Stockfish 19,1,16
+TA01,Hanging Piece,tactical,white,r6k/pp2r2p/4Rp1Q/3p4/8/1N1P2b1/PqP3PP/7K w - - 0 25,1,2,e6e7,46,0.001,0.004030799958854914,1,Stockfish 19,1,16
+TA01,Hanging Piece,tactical,white,r6k/pp2r2p/4Rp1Q/3p4/8/1N1P2b1/PqP3PP/7K w - - 0 25,2,2,e6e7,91,0.001,0.004086199915036559,2,Stockfish 19,1,16
+TA01,Hanging Piece,tactical,white,r6k/pp2r2p/4Rp1Q/3p4/8/1N1P2b1/PqP3PP/7K w - - 0 25,3,2,e6e7,164,0.001,0.003967000171542168,3,Stockfish 19,1,16
+TA01,Hanging Piece,tactical,white,r6k/pp2r2p/4Rp1Q/3p4/8/1N1P2b1/PqP3PP/7K w - - 0 25,4,2,e6e7,326,0.001,0.0047412000130862,4,Stockfish 19,1,16
+TA01,Hanging Piece,tactical,white,r6k/pp2r2p/4Rp1Q/3p4/8/1N1P2b1/PqP3PP/7K w - - 0 25,5,2,e6e7,604,0.001,0.004827599972486496,5,Stockfish 19,1,16
+TA02,Fork - Black,tactical,black,r4rk1/p3ppbp/Pp1q1np1/3PpbB1/2B5/2N2P2/1PPQ2PP/3RR1K1 b - - 0 18,1,2,d6c5,51,0.001,0.00460429978556931,1,Stockfish 19,1,16
+TA02,Fork - Black,tactical,black,r4rk1/p3ppbp/Pp1q1np1/3PpbB1/2B5/2N2P2/1PPQ2PP/3RR1K1 b - - 0 18,2,2,d6c5,204,0.001,0.004895000020042062,2,Stockfish 19,1,16
+TA02,Fork - Black,tactical,black,r4rk1/p3ppbp/Pp1q1np1/3PpbB1/2B5/2N2P2/1PPQ2PP/3RR1K1 b - - 0 18,3,2,d6c5,280,0.001,0.004327999893575907,3,Stockfish 19,1,16
+TA02,Fork - Black,tactical,black,r4rk1/p3ppbp/Pp1q1np1/3PpbB1/2B5/2N2P2/1PPQ2PP/3RR1K1 b - - 0 18,4,2,d6c5,474,0.001,0.004890700103715062,4,Stockfish 19,1,16
+TA02,Fork - Black,tactical,black,r4rk1/p3ppbp/Pp1q1np1/3PpbB1/2B5/2N2P2/1PPQ2PP/3RR1K1 b - - 0 18,5,2,d6c5,630,0.001,0.00456599984318018,5,Stockfish 19,1,16
+TA03,Fork - White,tactical,white,r2qk2r/pp2ppbp/1n1p2p1/3P4/2n5/2NBBP1P/PP3P2/R2QK2R w KQkq - 0 13,1,2,d3c4,59,0.001,0.004121399950236082,1,Stockfish 19,1,16
+TA03,Fork - White,tactical,white,r2qk2r/pp2ppbp/1n1p2p1/3P4/2n5/2NBBP1P/PP3P2/R2QK2R w KQkq - 0 13,2,2,d3c4,115,0.001,0.005095800152048469,2,Stockfish 19,1,16
+TA03,Fork - White,tactical,white,r2qk2r/pp2ppbp/1n1p2p1/3P4/2n5/2NBBP1P/PP3P2/R2QK2R w KQkq - 0 13,3,2,d3c4,174,0.001,0.004015000071376562,3,Stockfish 19,1,16
+TA03,Fork - White,tactical,white,r2qk2r/pp2ppbp/1n1p2p1/3P4/2n5/2NBBP1P/PP3P2/R2QK2R w KQkq - 0 13,4,2,d3c4,258,0.001,0.004644600208848715,4,Stockfish 19,1,16
+TA03,Fork - White,tactical,white,r2qk2r/pp2ppbp/1n1p2p1/3P4/2n5/2NBBP1P/PP3P2/R2QK2R w KQkq - 0 13,5,2,d3c4,372,0.001,0.0046004001051187515,5,Stockfish 19,1,16
+TA04,Hanging Piece - Black,tactical,black,3r3r/pQNk1ppp/1qnR1n2/1B6/8/8/PPP3PP/5R1K b - - 0 19,1,2,d7d6,10,0.001,0.004967099986970425,1,Stockfish 19,1,16
+TA04,Hanging Piece - Black,tactical,black,3r3r/pQNk1ppp/1qnR1n2/1B6/8/8/PPP3PP/5R1K b - - 0 19,2,2,d7d6,32,0.001,0.004042500164359808,2,Stockfish 19,1,16
+TA04,Hanging Piece - Black,tactical,black,3r3r/pQNk1ppp/1qnR1n2/1B6/8/8/PPP3PP/5R1K b - - 0 19,3,2,d7d6,58,0.001,0.004221700131893158,3,Stockfish 19,1,16
+TA04,Hanging Piece - Black,tactical,black,3r3r/pQNk1ppp/1qnR1n2/1B6/8/8/PPP3PP/5R1K b - - 0 19,4,2,d7d6,133,0.001,0.004262599861249328,4,Stockfish 19,1,16
+TA04,Hanging Piece - Black,tactical,black,3r3r/pQNk1ppp/1qnR1n2/1B6/8/8/PPP3PP/5R1K b - - 0 19,5,2,d7d6,293,0.001,0.004784399876371026,5,Stockfish 19,1,16
+TA05,Discovered Attack and Sacrifice,tactical,white,2r2rk1/pbq1bppp/8/8/2p1N3/P1Bn2P1/2Q2PBP/1R3RK1 w - - 4 24,1,2,b1b7,104,0.001,0.004810500191524625,1,Stockfish 19,1,16
+TA05,Discovered Attack and Sacrifice,tactical,white,2r2rk1/pbq1bppp/8/8/2p1N3/P1Bn2P1/2Q2PBP/1R3RK1 w - - 4 24,2,2,b1b7,154,0.001,0.005264800041913986,2,Stockfish 19,1,16
+TA05,Discovered Attack and Sacrifice,tactical,white,2r2rk1/pbq1bppp/8/8/2p1N3/P1Bn2P1/2Q2PBP/1R3RK1 w - - 4 24,3,2,b1b7,611,0.001,0.004643699852749705,3,Stockfish 19,1,16
+TA05,Discovered Attack and Sacrifice,tactical,white,2r2rk1/pbq1bppp/8/8/2p1N3/P1Bn2P1/2Q2PBP/1R3RK1 w - - 4 24,4,2,e4f6,1148,0.001,0.005036800168454647,4,Stockfish 19,1,16
+TA05,Discovered Attack and Sacrifice,tactical,white,2r2rk1/pbq1bppp/8/8/2p1N3/P1Bn2P1/2Q2PBP/1R3RK1 w - - 4 24,5,2,e4f6,1226,0.001,0.005512100178748369,5,Stockfish 19,1,16
+TA06,Interference and Kingside Attack,tactical,black,5rk1/p5p1/3bRr1p/1Pp4q/3p4/1P1Q1N2/P4PPP/4R1K1 b - - 0 22,1,2,f6f3,84,0.001,0.004831300117075443,1,Stockfish 19,1,16
+TA06,Interference and Kingside Attack,tactical,black,5rk1/p5p1/3bRr1p/1Pp4q/3p4/1P1Q1N2/P4PPP/4R1K1 b - - 0 22,2,2,f6f3,137,0.001,0.00468500005081296,2,Stockfish 19,1,16
+TA06,Interference and Kingside Attack,tactical,black,5rk1/p5p1/3bRr1p/1Pp4q/3p4/1P1Q1N2/P4PPP/4R1K1 b - - 0 22,3,2,f6f3,183,0.001,0.005141600035130978,3,Stockfish 19,1,16
+TA06,Interference and Kingside Attack,tactical,black,5rk1/p5p1/3bRr1p/1Pp4q/3p4/1P1Q1N2/P4PPP/4R1K1 b - - 0 22,4,2,f6f3,327,0.001,0.006930100033059716,4,Stockfish 19,1,16
+TA06,Interference and Kingside Attack,tactical,black,5rk1/p5p1/3bRr1p/1Pp4q/3p4/1P1Q1N2/P4PPP/4R1K1 b - - 0 22,5,2,f6f3,414,0.001,0.004760900046676397,5,Stockfish 19,1,16
+TA07,Deflection and Sacrifice,tactical,white,2r3k1/2r4p/4p1p1/1p1q1pP1/p2P1P1Q/P6R/4bB2/2R3K1 w - - 6 35,1,2,h4h7,52,0.001,0.005088200094178319,1,Stockfish 19,1,16
+TA07,Deflection and Sacrifice,tactical,white,2r3k1/2r4p/4p1p1/1p1q1pP1/p2P1P1Q/P6R/4bB2/2R3K1 w - - 6 35,2,2,h4h7,124,0.001,0.005188600160181522,2,Stockfish 19,1,16
+TA07,Deflection and Sacrifice,tactical,white,2r3k1/2r4p/4p1p1/1p1q1pP1/p2P1P1Q/P6R/4bB2/2R3K1 w - - 6 35,3,2,h4h7,289,0.001,0.004744899924844503,3,Stockfish 19,1,16
+TA07,Deflection and Sacrifice,tactical,white,2r3k1/2r4p/4p1p1/1p1q1pP1/p2P1P1Q/P6R/4bB2/2R3K1 w - - 6 35,4,2,h4h7,408,0.001,0.004871600074693561,4,Stockfish 19,1,16
+TA07,Deflection and Sacrifice,tactical,white,2r3k1/2r4p/4p1p1/1p1q1pP1/p2P1P1Q/P6R/4bB2/2R3K1 w - - 6 35,5,2,h4h7,478,0.001,0.004984500119462609,5,Stockfish 19,1,16
+TA08,Tactical Capture Sequence,tactical,black,r4rk1/pp2Bppp/2n1b3/q1pp4/8/P1Q2NP1/1PP1PP1P/2KR3R b - - 1 15,1,2,a5c3,59,0.001,0.004467600025236607,1,Stockfish 19,1,16
+TA08,Tactical Capture Sequence,tactical,black,r4rk1/pp2Bppp/2n1b3/q1pp4/8/P1Q2NP1/1PP1PP1P/2KR3R b - - 1 15,2,2,a5c3,110,0.001,0.004135999828577042,2,Stockfish 19,1,16
+TA08,Tactical Capture Sequence,tactical,black,r4rk1/pp2Bppp/2n1b3/q1pp4/8/P1Q2NP1/1PP1PP1P/2KR3R b - - 1 15,3,2,a5c3,171,0.001,0.004912700038403273,3,Stockfish 19,1,16
+TA08,Tactical Capture Sequence,tactical,black,r4rk1/pp2Bppp/2n1b3/q1pp4/8/P1Q2NP1/1PP1PP1P/2KR3R b - - 1 15,4,2,a5c3,252,0.001,0.0053057000041007996,4,Stockfish 19,1,16
+TA08,Tactical Capture Sequence,tactical,black,r4rk1/pp2Bppp/2n1b3/q1pp4/8/P1Q2NP1/1PP1PP1P/2KR3R b - - 1 15,5,2,a5c3,355,0.001,0.00444169994443655,5,Stockfish 19,1,16
+EG01,Pawn Endgame - White,endgame,white,8/6p1/8/8/4P2k/5KpP/8/8 w - - 4 47,1,2,f3g2,7,0.001,0.00465840008109808,1,Stockfish 19,1,16
+EG01,Pawn Endgame - White,endgame,white,8/6p1/8/8/4P2k/5KpP/8/8 w - - 4 47,2,2,f3g2,34,0.001,0.004115800140425563,2,Stockfish 19,1,16
+EG01,Pawn Endgame - White,endgame,white,8/6p1/8/8/4P2k/5KpP/8/8 w - - 4 47,3,2,f3g2,72,0.001,0.004599099978804588,3,Stockfish 19,1,16
+EG01,Pawn Endgame - White,endgame,white,8/6p1/8/8/4P2k/5KpP/8/8 w - - 4 47,4,2,f3g2,111,0.001,0.004593899939209223,4,Stockfish 19,1,16
+EG01,Pawn Endgame - White,endgame,white,8/6p1/8/8/4P2k/5KpP/8/8 w - - 4 47,5,2,f3g2,171,0.001,0.005164500093087554,5,Stockfish 19,1,16
+EG02,Pawn Endgame - Black,endgame,black,8/2p5/8/2pPk2p/8/3K3P/6P1/8 b - - 2 42,1,2,h5h4,9,0.001,0.004455499816685915,1,Stockfish 19,1,16
+EG02,Pawn Endgame - Black,endgame,black,8/2p5/8/2pPk2p/8/3K3P/6P1/8 b - - 2 42,2,2,h5h4,190,0.001,0.004340199986472726,2,Stockfish 19,1,16
+EG02,Pawn Endgame - Black,endgame,black,8/2p5/8/2pPk2p/8/3K3P/6P1/8 b - - 2 42,3,2,h5h4,234,0.001,0.004638199927285314,3,Stockfish 19,1,16
+EG02,Pawn Endgame - Black,endgame,black,8/2p5/8/2pPk2p/8/3K3P/6P1/8 b - - 2 42,4,2,e5d5,658,0.001,0.004496600013226271,4,Stockfish 19,1,16
+EG02,Pawn Endgame - Black,endgame,black,8/2p5/8/2pPk2p/8/3K3P/6P1/8 b - - 2 42,5,2,h5h4,925,0.001,0.005123200127854943,5,Stockfish 19,1,16
+EG03,Rook Endgame - White,endgame,white,8/5k2/4R2p/p7/5rPK/8/7P/8 w - - 3 43,1,2,e6h6,21,0.001,0.004270999925211072,1,Stockfish 19,1,16
+EG03,Rook Endgame - White,endgame,white,8/5k2/4R2p/p7/5rPK/8/7P/8 w - - 3 43,2,2,e6h6,48,0.001,0.004893500125035644,2,Stockfish 19,1,16
+EG03,Rook Endgame - White,endgame,white,8/5k2/4R2p/p7/5rPK/8/7P/8 w - - 3 43,3,2,e6h6,98,0.001,0.00503879995085299,3,Stockfish 19,1,16
+EG03,Rook Endgame - White,endgame,white,8/5k2/4R2p/p7/5rPK/8/7P/8 w - - 3 43,4,2,e6h6,227,0.001,0.004703599959611893,4,Stockfish 19,1,16
+EG03,Rook Endgame - White,endgame,white,8/5k2/4R2p/p7/5rPK/8/7P/8 w - - 3 43,5,2,e6h6,321,0.001,0.005120599875226617,5,Stockfish 19,1,16
+EG04,Rook Endgame - Black,endgame,black,8/8/1p6/k7/P7/1KR4r/8/8 b - - 27 64,1,2,h3c3,21,0.001,0.004207999911159277,1,Stockfish 19,1,16
+EG04,Rook Endgame - Black,endgame,black,8/8/1p6/k7/P7/1KR4r/8/8 b - - 27 64,2,2,h3c3,73,0.001,0.00536489998921752,2,Stockfish 19,1,16
+EG04,Rook Endgame - Black,endgame,black,8/8/1p6/k7/P7/1KR4r/8/8 b - - 27 64,3,2,h3c3,100,0.001,0.00558570004068315,3,Stockfish 19,1,16
+EG04,Rook Endgame - Black,endgame,black,8/8/1p6/k7/P7/1KR4r/8/8 b - - 27 64,4,2,h3c3,126,0.001,0.004962199833244085,4,Stockfish 19,1,16
+EG04,Rook Endgame - Black,endgame,black,8/8/1p6/k7/P7/1KR4r/8/8 b - - 27 64,5,2,h3c3,179,0.001,0.005992999998852611,5,Stockfish 19,1,16
+EG05,Queen Endgame - White,endgame,white,8/6pk/7p/2pq4/3p4/5PP1/P3QK1P/8 w - - 2 41,1,2,e2e4,33,0.001,0.00642880005761981,1,Stockfish 19,1,16
+EG05,Queen Endgame - White,endgame,white,8/6pk/7p/2pq4/3p4/5PP1/P3QK1P/8 w - - 2 41,2,2,e2e4,73,0.001,0.004614700097590685,2,Stockfish 19,1,16
+EG05,Queen Endgame - White,endgame,white,8/6pk/7p/2pq4/3p4/5PP1/P3QK1P/8 w - - 2 41,3,2,e2e4,116,0.001,0.0054252000991255045,3,Stockfish 19,1,16
+EG05,Queen Endgame - White,endgame,white,8/6pk/7p/2pq4/3p4/5PP1/P3QK1P/8 w - - 2 41,4,2,e2e4,180,0.001,0.0066096000373363495,4,Stockfish 19,1,16
+EG05,Queen Endgame - White,endgame,white,8/6pk/7p/2pq4/3p4/5PP1/P3QK1P/8 w - - 2 41,5,2,e2e4,270,0.001,0.007042099954560399,5,Stockfish 19,1,16
+EG06,Queen Endgame - Black,endgame,black,8/1p5k/p3p1q1/3pP3/2p3PQ/2P5/PP6/2K5 b - - 4 33,1,2,g6h6,11,0.001,0.004525500116869807,1,Stockfish 19,1,16
+EG06,Queen Endgame - Black,endgame,black,8/1p5k/p3p1q1/3pP3/2p3PQ/2P5/PP6/2K5 b - - 4 33,2,2,g6h6,28,0.001,0.006810300052165985,2,Stockfish 19,1,16
+EG06,Queen Endgame - Black,endgame,black,8/1p5k/p3p1q1/3pP3/2p3PQ/2P5/PP6/2K5 b - - 4 33,3,2,g6h6,40,0.001,0.0054552999790757895,3,Stockfish 19,1,16
+EG06,Queen Endgame - Black,endgame,black,8/1p5k/p3p1q1/3pP3/2p3PQ/2P5/PP6/2K5 b - - 4 33,4,2,g6h6,86,0.001,0.0045871001202613115,4,Stockfish 19,1,16
+EG06,Queen Endgame - Black,endgame,black,8/1p5k/p3p1q1/3pP3/2p3PQ/2P5/PP6/2K5 b - - 4 33,5,2,g6h6,163,0.001,0.005187799921259284,5,Stockfish 19,1,16
+EG07,Knight Endgame - White,endgame,white,8/2p5/pp1p4/P2Pk2p/1PP1p2P/2n1K2P/3N4/8 w - - 0 46,1,2,b4b5,16,0.001,0.0047842999920248985,1,Stockfish 19,1,16
+EG07,Knight Endgame - White,endgame,white,8/2p5/pp1p4/P2Pk2p/1PP1p2P/2n1K2P/3N4/8 w - - 0 46,2,2,b4b5,33,0.001,0.004108099965378642,2,Stockfish 19,1,16
+EG07,Knight Endgame - White,endgame,white,8/2p5/pp1p4/P2Pk2p/1PP1p2P/2n1K2P/3N4/8 w - - 0 46,3,2,b4b5,67,0.001,0.004713800037279725,3,Stockfish 19,1,16
+EG07,Knight Endgame - White,endgame,white,8/2p5/pp1p4/P2Pk2p/1PP1p2P/2n1K2P/3N4/8 w - - 0 46,4,2,b4b5,142,0.001,0.004192299908027053,4,Stockfish 19,1,16
+EG07,Knight Endgame - White,endgame,white,8/2p5/pp1p4/P2Pk2p/1PP1p2P/2n1K2P/3N4/8 w - - 0 46,5,2,b4b5,391,0.001,0.004879900021478534,5,Stockfish 19,1,16
+EG08,Bishop Endgame - Black,endgame,black,5k2/4bB2/4P3/2p2P2/2b5/8/p7/B6K b - - 5 48,1,2,e7g5,19,0.001,0.003982800059020519,1,Stockfish 19,1,16
+EG08,Bishop Endgame - Black,endgame,black,5k2/4bB2/4P3/2p2P2/2b5/8/p7/B6K b - - 5 48,2,2,e7g5,427,0.001,0.0053974001202732325,2,Stockfish 19,1,16
+EG08,Bishop Endgame - Black,endgame,black,5k2/4bB2/4P3/2p2P2/2b5/8/p7/B6K b - - 5 48,3,2,c4d5,842,0.001,0.005528599955141544,3,Stockfish 19,1,16
+EG08,Bishop Endgame - Black,endgame,black,5k2/4bB2/4P3/2p2P2/2b5/8/p7/B6K b - - 5 48,4,2,e7g5,974,0.001,0.004322800086811185,4,Stockfish 19,1,16
+EG08,Bishop Endgame - Black,endgame,black,5k2/4bB2/4P3/2p2P2/2b5/8/p7/B6K b - - 5 48,5,2,e7g5,1139,0.001,0.005210600094869733,5,Stockfish 19,1,16
+MT01,Mate in One - White,mate,white,6k1/p1p3pp/4N3/1p6/2q1r1n1/2B5/PP4PP/3R1R1K w - - 0 29,1,2,d1d8,44,0.001,0.004694599891081452,1,Stockfish 19,1,16
+MT01,Mate in One - White,mate,white,6k1/p1p3pp/4N3/1p6/2q1r1n1/2B5/PP4PP/3R1R1K w - - 0 29,2,2,d1d8,88,0.001,0.004637900041416287,2,Stockfish 19,1,16
+MT01,Mate in One - White,mate,white,6k1/p1p3pp/4N3/1p6/2q1r1n1/2B5/PP4PP/3R1R1K w - - 0 29,3,2,d1d8,132,0.001,0.004503099946305156,3,Stockfish 19,1,16
+MT01,Mate in One - White,mate,white,6k1/p1p3pp/4N3/1p6/2q1r1n1/2B5/PP4PP/3R1R1K w - - 0 29,4,2,d1d8,176,0.001,0.004104700172320008,4,Stockfish 19,1,16
+MT01,Mate in One - White,mate,white,6k1/p1p3pp/4N3/1p6/2q1r1n1/2B5/PP4PP/3R1R1K w - - 0 29,5,2,d1d8,220,0.001,0.004472299944609404,5,Stockfish 19,1,16
+MT02,Mate in One - Black,mate,black,r4rk1/pp3ppp/8/2bqp2Q/3N4/P2Bn2P/1PPN1P2/R1B2RK1 b - - 0 15,1,2,d5g2,77,0.001,0.004249899880960584,1,Stockfish 19,1,16
+MT02,Mate in One - Black,mate,black,r4rk1/pp3ppp/8/2bqp2Q/3N4/P2Bn2P/1PPN1P2/R1B2RK1 b - - 0 15,2,2,d5g2,123,0.001,0.004752000095322728,2,Stockfish 19,1,16
+MT02,Mate in One - Black,mate,black,r4rk1/pp3ppp/8/2bqp2Q/3N4/P2Bn2P/1PPN1P2/R1B2RK1 b - - 0 15,3,2,d5g2,169,0.001,0.005109099904075265,3,Stockfish 19,1,16
+MT02,Mate in One - Black,mate,black,r4rk1/pp3ppp/8/2bqp2Q/3N4/P2Bn2P/1PPN1P2/R1B2RK1 b - - 0 15,4,2,d5g2,215,0.001,0.004341799998655915,4,Stockfish 19,1,16
+MT02,Mate in One - Black,mate,black,r4rk1/pp3ppp/8/2bqp2Q/3N4/P2Bn2P/1PPN1P2/R1B2RK1 b - - 0 15,5,2,d5g2,261,0.001,0.004826400196179748,5,Stockfish 19,1,16
+MT03,Back-Rank Mate in Two - White,mate,white,6k1/5ppp/r1p5/p1n1rP2/8/2P2N1P/2P3P1/3R2K1 w - - 0 22,1,2,d1d8,33,0.001,0.004020400112494826,1,Stockfish 19,1,16
+MT03,Back-Rank Mate in Two - White,mate,white,6k1/5ppp/r1p5/p1n1rP2/8/2P2N1P/2P3P1/3R2K1 w - - 0 22,2,2,d1d8,92,0.001,0.004626100184395909,2,Stockfish 19,1,16
+MT03,Back-Rank Mate in Two - White,mate,white,6k1/5ppp/r1p5/p1n1rP2/8/2P2N1P/2P3P1/3R2K1 w - - 0 22,3,2,d1d8,146,0.001,0.004107499960809946,3,Stockfish 19,1,16
+MT03,Back-Rank Mate in Two - White,mate,white,6k1/5ppp/r1p5/p1n1rP2/8/2P2N1P/2P3P1/3R2K1 w - - 0 22,4,2,d1d8,192,0.001,0.004451700020581484,4,Stockfish 19,1,16
+MT03,Back-Rank Mate in Two - White,mate,white,6k1/5ppp/r1p5/p1n1rP2/8/2P2N1P/2P3P1/3R2K1 w - - 0 22,5,2,d1d8,236,0.001,0.0040617999620735645,5,Stockfish 19,1,16
+MT04,Opera Mate in Two - Black,mate,black,4r3/1k6/pp3P2/1b5p/3R1p2/P1R2P2/1P4PP/6K1 b - - 0 35,1,2,e8e1,29,0.001,0.004349699942395091,1,Stockfish 19,1,16
+MT04,Opera Mate in Two - Black,mate,black,4r3/1k6/pp3P2/1b5p/3R1p2/P1R2P2/1P4PP/6K1 b - - 0 35,2,2,e8e1,56,0.001,0.004003399983048439,2,Stockfish 19,1,16
+MT04,Opera Mate in Two - Black,mate,black,4r3/1k6/pp3P2/1b5p/3R1p2/P1R2P2/1P4PP/6K1 b - - 0 35,3,2,e8e1,113,0.001,0.004682600032538176,3,Stockfish 19,1,16
+MT04,Opera Mate in Two - Black,mate,black,4r3/1k6/pp3P2/1b5p/3R1p2/P1R2P2/1P4PP/6K1 b - - 0 35,4,2,e8e1,160,0.001,0.004228300182148814,4,Stockfish 19,1,16
+MT04,Opera Mate in Two - Black,mate,black,4r3/1k6/pp3P2/1b5p/3R1p2/P1R2P2/1P4PP/6K1 b - - 0 35,5,2,e8e1,200,0.001,0.004677299875766039,5,Stockfish 19,1,16
+OP01,Starting Position,opening,white,rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1,1,3,d2d4,20,0.001,0.0041912999004125595,1,Stockfish 19,1,16
+OP01,Starting Position,opening,white,rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1,2,3,e2e4,148,0.001,0.00433359993621707,2,Stockfish 19,1,16
+OP01,Starting Position,opening,white,rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1,3,3,e2e4,1128,0.001,0.0058454000391066074,3,Stockfish 19,1,16
+OP01,Starting Position,opening,white,rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1,4,3,e2e4,1262,0.001,0.005000599892809987,4,Stockfish 19,1,16
+OP01,Starting Position,opening,white,rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1,5,3,e2e4,1692,0.001,0.006234499858692288,5,Stockfish 19,1,16
+OP02,King's Pawn Opening,opening,black,rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1,1,3,e7e5,22,0.001,0.004799499874934554,1,Stockfish 19,1,16
+OP02,King's Pawn Opening,opening,black,rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1,2,3,e7e5,48,0.001,0.003971600206568837,2,Stockfish 19,1,16
+OP02,King's Pawn Opening,opening,black,rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1,3,3,c7c5,585,0.001,0.004967299988493323,3,Stockfish 19,1,16
+OP02,King's Pawn Opening,opening,black,rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1,4,3,c7c5,702,0.001,0.004427100066095591,4,Stockfish 19,1,16
+OP02,King's Pawn Opening,opening,black,rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1,5,3,c7c5,1046,0.001,0.0055924998596310616,5,Stockfish 19,1,16
+OP03,Sicilian Defense,opening,white,rnbqkbnr/pp1ppppp/8/2p5/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2,1,3,g1f3,32,0.001,0.004494499880820513,1,Stockfish 19,1,16
+OP03,Sicilian Defense,opening,white,rnbqkbnr/pp1ppppp/8/2p5/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2,2,3,g1f3,172,0.001,0.004149500047788024,2,Stockfish 19,1,16
+OP03,Sicilian Defense,opening,white,rnbqkbnr/pp1ppppp/8/2p5/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2,3,3,g1f3,232,0.001,0.004840099951252341,3,Stockfish 19,1,16
+OP03,Sicilian Defense,opening,white,rnbqkbnr/pp1ppppp/8/2p5/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2,4,3,g1f3,1320,0.001,0.0050808999221771955,4,Stockfish 19,1,16
+OP03,Sicilian Defense,opening,white,rnbqkbnr/pp1ppppp/8/2p5/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2,5,3,c2c3,1549,0.001,0.006371799856424332,5,Stockfish 19,1,16
+OP04,French Defense: Normal Variation,opening,black,rnbqkbnr/pppp1ppp/4p3/8/3PP3/8/PPP2PPP/RNBQKBNR b KQkq - 0 2,1,3,d7d5,39,0.001,0.004607100039720535,1,Stockfish 19,1,16
+OP04,French Defense: Normal Variation,opening,black,rnbqkbnr/pppp1ppp/4p3/8/3PP3/8/PPP2PPP/RNBQKBNR b KQkq - 0 2,2,3,d7d5,89,0.001,0.004118100041523576,2,Stockfish 19,1,16
+OP04,French Defense: Normal Variation,opening,black,rnbqkbnr/pppp1ppp/4p3/8/3PP3/8/PPP2PPP/RNBQKBNR b KQkq - 0 2,3,3,c7c5,238,0.001,0.004604199901223183,3,Stockfish 19,1,16
+OP04,French Defense: Normal Variation,opening,black,rnbqkbnr/pppp1ppp/4p3/8/3PP3/8/PPP2PPP/RNBQKBNR b KQkq - 0 2,4,3,d7d5,428,0.001,0.0042443000711500645,4,Stockfish 19,1,16
+OP04,French Defense: Normal Variation,opening,black,rnbqkbnr/pppp1ppp/4p3/8/3PP3/8/PPP2PPP/RNBQKBNR b KQkq - 0 2,5,3,d7d5,945,0.001,0.005577699979767203,5,Stockfish 19,1,16
+OP05,Queen's Gambit,opening,black,rnbqkbnr/ppp1pppp/8/3p4/2PP4/8/PP2PPPP/RNBQKBNR b KQkq - 0 2,1,3,d5c4,30,0.001,0.0047217002138495445,1,Stockfish 19,1,16
+OP05,Queen's Gambit,opening,black,rnbqkbnr/ppp1pppp/8/3p4/2PP4/8/PP2PPPP/RNBQKBNR b KQkq - 0 2,2,3,d5c4,186,0.001,0.004326399881392717,2,Stockfish 19,1,16
+OP05,Queen's Gambit,opening,black,rnbqkbnr/ppp1pppp/8/3p4/2PP4/8/PP2PPPP/RNBQKBNR b KQkq - 0 2,3,3,e7e6,846,0.001,0.004908700007945299,3,Stockfish 19,1,16
+OP05,Queen's Gambit,opening,black,rnbqkbnr/ppp1pppp/8/3p4/2PP4/8/PP2PPPP/RNBQKBNR b KQkq - 0 2,4,3,e7e6,1019,0.001,0.004488999955356121,4,Stockfish 19,1,16
+OP05,Queen's Gambit,opening,black,rnbqkbnr/ppp1pppp/8/3p4/2PP4/8/PP2PPPP/RNBQKBNR b KQkq - 0 2,5,3,d5c4,3962,0.003,0.007285300176590681,5,Stockfish 19,1,16
+OP06,Italian Game: Giuoco Piano,opening,white,r1bqk1nr/pppp1ppp/2n5/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4,1,3,e1g1,36,0.001,0.004796799970790744,1,Stockfish 19,1,16
+OP06,Italian Game: Giuoco Piano,opening,white,r1bqk1nr/pppp1ppp/2n5/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4,2,3,c2c3,134,0.001,0.004217599984258413,2,Stockfish 19,1,16
+OP06,Italian Game: Giuoco Piano,opening,white,r1bqk1nr/pppp1ppp/2n5/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4,3,3,c2c3,470,0.001,0.005606800084933639,3,Stockfish 19,1,16
+OP06,Italian Game: Giuoco Piano,opening,white,r1bqk1nr/pppp1ppp/2n5/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4,4,3,c2c3,569,0.002,0.005910099949687719,4,Stockfish 19,1,16
+OP06,Italian Game: Giuoco Piano,opening,white,r1bqk1nr/pppp1ppp/2n5/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4,5,3,c2c3,725,0.001,0.004838299937546253,5,Stockfish 19,1,16
+OP07,Ruy Lopez,opening,black,r1bqkbnr/pppp1ppp/2n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3,1,3,g8f6,52,0.001,0.004613500088453293,1,Stockfish 19,1,16
+OP07,Ruy Lopez,opening,black,r1bqkbnr/pppp1ppp/2n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3,2,3,g8f6,97,0.001,0.004066700115799904,2,Stockfish 19,1,16
+OP07,Ruy Lopez,opening,black,r1bqkbnr/pppp1ppp/2n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3,3,3,g8f6,155,0.001,0.004490999970585108,3,Stockfish 19,1,16
+OP07,Ruy Lopez,opening,black,r1bqkbnr/pppp1ppp/2n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3,4,3,g8e7,1271,0.002,0.006552199833095074,4,Stockfish 19,1,16
+OP07,Ruy Lopez,opening,black,r1bqkbnr/pppp1ppp/2n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3,5,3,g8e7,1541,0.001,0.0059402999468147755,5,Stockfish 19,1,16
+OP08,King's Indian Defense,opening,white,rnbqk2r/ppppppbp/5np1/8/2PP4/2N5/PP2PPPP/R1BQKBNR w KQkq - 2 4,1,3,e2e4,33,0.001,0.004014099948108196,1,Stockfish 19,1,16
+OP08,King's Indian Defense,opening,white,rnbqk2r/ppppppbp/5np1/8/2PP4/2N5/PP2PPPP/R1BQKBNR w KQkq - 2 4,2,3,e2e4,73,0.001,0.004293000092729926,2,Stockfish 19,1,16
+OP08,King's Indian Defense,opening,white,rnbqk2r/ppppppbp/5np1/8/2PP4/2N5/PP2PPPP/R1BQKBNR w KQkq - 2 4,3,3,e2e4,710,0.001,0.004341399995610118,3,Stockfish 19,1,16
+OP08,King's Indian Defense,opening,white,rnbqk2r/ppppppbp/5np1/8/2PP4/2N5/PP2PPPP/R1BQKBNR w KQkq - 2 4,4,3,e2e4,1346,0.001,0.0053715999238193035,4,Stockfish 19,1,16
+OP08,King's Indian Defense,opening,white,rnbqk2r/ppppppbp/5np1/8/2PP4/2N5/PP2PPPP/R1BQKBNR w KQkq - 2 4,5,3,e2e4,3067,0.003,0.006545299896970391,5,Stockfish 19,1,16
+MG01,Fischer vs. Spassky (1972) - After White's 14th move,middlegame,black,rnr3k1/p3qpp1/1p2b2p/1Bpp4/3P4/Q3PN2/PP3PPP/2R1K2R b K - 3 14,1,3,a7a6,61,0.001,0.004100600024685264,1,Stockfish 19,1,16
+MG01,Fischer vs. Spassky (1972) - After White's 14th move,middlegame,black,rnr3k1/p3qpp1/1p2b2p/1Bpp4/3P4/Q3PN2/PP3PPP/2R1K2R b K - 3 14,2,3,a7a6,106,0.002,0.0065391999669373035,2,Stockfish 19,1,16
+MG01,Fischer vs. Spassky (1972) - After White's 14th move,middlegame,black,rnr3k1/p3qpp1/1p2b2p/1Bpp4/3P4/Q3PN2/PP3PPP/2R1K2R b K - 3 14,3,3,b8d7,698,0.002,0.008352200035005808,3,Stockfish 19,1,16
+MG01,Fischer vs. Spassky (1972) - After White's 14th move,middlegame,black,rnr3k1/p3qpp1/1p2b2p/1Bpp4/3P4/Q3PN2/PP3PPP/2R1K2R b K - 3 14,4,3,b8d7,2523,0.007,0.01482050004415214,4,Stockfish 19,1,16
+MG01,Fischer vs. Spassky (1972) - After White's 14th move,middlegame,black,rnr3k1/p3qpp1/1p2b2p/1Bpp4/3P4/Q3PN2/PP3PPP/2R1K2R b K - 3 14,5,3,b8d7,4446,0.006,0.011650200001895428,5,Stockfish 19,1,16
+MG02,Fischer vs. Spassky (1972) - After Black's 18th move,middlegame,white,2r2qk1/r2n1pp1/p3b2p/2pp4/3N4/Q3P3/PP2BPPP/2R2RK1 w - - 6 19,1,3,d4e6,67,0.001,0.005663400050252676,1,Stockfish 19,1,16
+MG02,Fischer vs. Spassky (1972) - After Black's 18th move,middlegame,white,2r2qk1/r2n1pp1/p3b2p/2pp4/3N4/Q3P3/PP2BPPP/2R2RK1 w - - 6 19,2,3,d4e6,203,0.001,0.008037799969315529,2,Stockfish 19,1,16
+MG02,Fischer vs. Spassky (1972) - After Black's 18th move,middlegame,white,2r2qk1/r2n1pp1/p3b2p/2pp4/3N4/Q3P3/PP2BPPP/2R2RK1 w - - 6 19,3,3,d4e6,266,0.002,0.0063045998103916645,3,Stockfish 19,1,16
+MG02,Fischer vs. Spassky (1972) - After Black's 18th move,middlegame,white,2r2qk1/r2n1pp1/p3b2p/2pp4/3N4/Q3P3/PP2BPPP/2R2RK1 w - - 6 19,4,3,d4e6,983,0.004,0.009514200035482645,4,Stockfish 19,1,16
+MG02,Fischer vs. Spassky (1972) - After Black's 18th move,middlegame,white,2r2qk1/r2n1pp1/p3b2p/2pp4/3N4/Q3P3/PP2BPPP/2R2RK1 w - - 6 19,5,3,d4e6,1220,0.001,0.005550599889829755,5,Stockfish 19,1,16
+MG03,Anand vs. Carlsen (2013) - After White's 14th move,middlegame,black,r1bq1rk1/p4ppp/5n2/1p1p4/2pP2P1/PnP1PPN1/R5BP/2BQ1RK1 b - - 1 14,1,3,b3c1,44,0.001,0.004313099896535277,1,Stockfish 19,1,16
+MG03,Anand vs. Carlsen (2013) - After White's 14th move,middlegame,black,r1bq1rk1/p4ppp/5n2/1p1p4/2pP2P1/PnP1PPN1/R5BP/2BQ1RK1 b - - 1 14,2,3,b3c1,93,0.001,0.004444099962711334,2,Stockfish 19,1,16
+MG03,Anand vs. Carlsen (2013) - After White's 14th move,middlegame,black,r1bq1rk1/p4ppp/5n2/1p1p4/2pP2P1/PnP1PPN1/R5BP/2BQ1RK1 b - - 1 14,3,3,b3c1,138,0.001,0.004108899971470237,3,Stockfish 19,1,16
+MG03,Anand vs. Carlsen (2013) - After White's 14th move,middlegame,black,r1bq1rk1/p4ppp/5n2/1p1p4/2pP2P1/PnP1PPN1/R5BP/2BQ1RK1 b - - 1 14,4,3,a7a5,1378,0.001,0.006022199988365173,4,Stockfish 19,1,16
+MG03,Anand vs. Carlsen (2013) - After White's 14th move,middlegame,black,r1bq1rk1/p4ppp/5n2/1p1p4/2pP2P1/PnP1PPN1/R5BP/2BQ1RK1 b - - 1 14,5,3,b3c1,2101,0.002,0.00595869985409081,5,Stockfish 19,1,16
+MG04,Anand vs. Carlsen (2013) - After Black's 18th move,middlegame,white,2bq1rk1/2n2ppp/r7/pp1pP1P1/2pP4/P1P2PN1/R5BP/2Q2RK1 w - - 1 19,1,3,f3f4,33,0.001,0.004148300038650632,1,Stockfish 19,1,16
+MG04,Anand vs. Carlsen (2013) - After Black's 18th move,middlegame,white,2bq1rk1/2n2ppp/r7/pp1pP1P1/2pP4/P1P2PN1/R5BP/2Q2RK1 w - - 1 19,2,3,f3f4,357,0.001,0.004804299911484122,2,Stockfish 19,1,16
+MG04,Anand vs. Carlsen (2013) - After Black's 18th move,middlegame,white,2bq1rk1/2n2ppp/r7/pp1pP1P1/2pP4/P1P2PN1/R5BP/2Q2RK1 w - - 1 19,3,3,f3f4,418,0.001,0.004918700084090233,3,Stockfish 19,1,16
+MG04,Anand vs. Carlsen (2013) - After Black's 18th move,middlegame,white,2bq1rk1/2n2ppp/r7/pp1pP1P1/2pP4/P1P2PN1/R5BP/2Q2RK1 w - - 1 19,4,3,f3f4,523,0.001,0.0047085999976843596,4,Stockfish 19,1,16
+MG04,Anand vs. Carlsen (2013) - After Black's 18th move,middlegame,white,2bq1rk1/2n2ppp/r7/pp1pP1P1/2pP4/P1P2PN1/R5BP/2Q2RK1 w - - 1 19,5,3,f3f4,647,0.001,0.004855399951338768,5,Stockfish 19,1,16
+MG05,Carlsen vs. Karjakin (2016) - After White's 14th move,middlegame,black,r1b2rk1/ppp2pp1/2np1q1p/1B2p3/4P3/2PPNNPn/PP3P1P/R2Q1R1K b - - 2 14,1,3,c6e7,45,0.001,0.004940300015732646,1,Stockfish 19,1,16
+MG05,Carlsen vs. Karjakin (2016) - After White's 14th move,middlegame,black,r1b2rk1/ppp2pp1/2np1q1p/1B2p3/4P3/2PPNNPn/PP3P1P/R2Q1R1K b - - 2 14,2,3,c6e7,87,0.001,0.004843400092795491,2,Stockfish 19,1,16
+MG05,Carlsen vs. Karjakin (2016) - After White's 14th move,middlegame,black,r1b2rk1/ppp2pp1/2np1q1p/1B2p3/4P3/2PPNNPn/PP3P1P/R2Q1R1K b - - 2 14,3,3,c6e7,629,0.001,0.004344099899753928,3,Stockfish 19,1,16
+MG05,Carlsen vs. Karjakin (2016) - After White's 14th move,middlegame,black,r1b2rk1/ppp2pp1/2np1q1p/1B2p3/4P3/2PPNNPn/PP3P1P/R2Q1R1K b - - 2 14,4,3,c6e7,1419,0.002,0.005660200025886297,4,Stockfish 19,1,16
+MG05,Carlsen vs. Karjakin (2016) - After White's 14th move,middlegame,black,r1b2rk1/ppp2pp1/2np1q1p/1B2p3/4P3/2PPNNPn/PP3P1P/R2Q1R1K b - - 2 14,5,3,c6e7,1665,0.003,0.006873500067740679,5,Stockfish 19,1,16
+MG06,Carlsen vs. Karjakin (2016) - After Black's 18th move,middlegame,white,r4rk1/1p3pp1/2ppbqnp/p3p3/P3P3/1BPPNNPn/1P2QP1P/R4R1K w - - 1 19,1,3,f3d2,53,0.001,0.00468640006147325,1,Stockfish 19,1,16
+MG06,Carlsen vs. Karjakin (2016) - After Black's 18th move,middlegame,white,r4rk1/1p3pp1/2ppbqnp/p3p3/P3P3/1BPPNNPn/1P2QP1P/R4R1K w - - 1 19,2,3,f3d2,102,0.001,0.004651500144973397,2,Stockfish 19,1,16
+MG06,Carlsen vs. Karjakin (2016) - After Black's 18th move,middlegame,white,r4rk1/1p3pp1/2ppbqnp/p3p3/P3P3/1BPPNNPn/1P2QP1P/R4R1K w - - 1 19,3,3,f3d2,197,0.001,0.0041877999901771545,3,Stockfish 19,1,16
+MG06,Carlsen vs. Karjakin (2016) - After Black's 18th move,middlegame,white,r4rk1/1p3pp1/2ppbqnp/p3p3/P3P3/1BPPNNPn/1P2QP1P/R4R1K w - - 1 19,4,3,f3d2,280,0.001,0.005708999931812286,4,Stockfish 19,1,16
+MG06,Carlsen vs. Karjakin (2016) - After Black's 18th move,middlegame,white,r4rk1/1p3pp1/2ppbqnp/p3p3/P3P3/1BPPNNPn/1P2QP1P/R4R1K w - - 1 19,5,3,f3d2,435,0.001,0.005414000013843179,5,Stockfish 19,1,16
+MG07,Carlsen vs. Caruana (2018) - After White's 14th move,middlegame,black,r1b1kb1r/pp1n1ppp/2ppn3/8/3P1N2/N1P2P2/PP4PP/R1B1KB1R b KQkq - 1 14,1,3,d7b6,61,0.001,0.004729999927803874,1,Stockfish 19,1,16
+MG07,Carlsen vs. Caruana (2018) - After White's 14th move,middlegame,black,r1b1kb1r/pp1n1ppp/2ppn3/8/3P1N2/N1P2P2/PP4PP/R1B1KB1R b KQkq - 1 14,2,3,d7b6,99,0.001,0.004584099864587188,2,Stockfish 19,1,16
+MG07,Carlsen vs. Caruana (2018) - After White's 14th move,middlegame,black,r1b1kb1r/pp1n1ppp/2ppn3/8/3P1N2/N1P2P2/PP4PP/R1B1KB1R b KQkq - 1 14,3,3,d7b6,147,0.001,0.004400500096380711,3,Stockfish 19,1,16
+MG07,Carlsen vs. Caruana (2018) - After White's 14th move,middlegame,black,r1b1kb1r/pp1n1ppp/2ppn3/8/3P1N2/N1P2P2/PP4PP/R1B1KB1R b KQkq - 1 14,4,3,d7f6,1626,0.001,0.005555800162255764,4,Stockfish 19,1,16
+MG07,Carlsen vs. Caruana (2018) - After White's 14th move,middlegame,black,r1b1kb1r/pp1n1ppp/2ppn3/8/3P1N2/N1P2P2/PP4PP/R1B1KB1R b KQkq - 1 14,5,3,d7b6,1981,0.002,0.005978800123557448,5,Stockfish 19,1,16
+MG08,Carlsen vs. Caruana (2018) - After Black's 18th move,middlegame,white,r3k2r/pp3pp1/1npbb3/3p3p/3P4/2PB1P2/PPN2KPP/R1B4R w kq - 0 19,1,3,a2a4,38,0.001,0.004334399942308664,1,Stockfish 19,1,16
+MG08,Carlsen vs. Caruana (2018) - After Black's 18th move,middlegame,white,r3k2r/pp3pp1/1npbb3/3p3p/3P4/2PB1P2/PPN2KPP/R1B4R w kq - 0 19,2,3,a2a4,83,0.001,0.004466900136321783,2,Stockfish 19,1,16
+MG08,Carlsen vs. Caruana (2018) - After Black's 18th move,middlegame,white,r3k2r/pp3pp1/1npbb3/3p3p/3P4/2PB1P2/PPN2KPP/R1B4R w kq - 0 19,3,3,h2h4,249,0.001,0.0054778000339865685,3,Stockfish 19,1,16
+MG08,Carlsen vs. Caruana (2018) - After Black's 18th move,middlegame,white,r3k2r/pp3pp1/1npbb3/3p3p/3P4/2PB1P2/PPN2KPP/R1B4R w kq - 0 19,4,3,h2h4,362,0.001,0.004464100115001202,4,Stockfish 19,1,16
+MG08,Carlsen vs. Caruana (2018) - After Black's 18th move,middlegame,white,r3k2r/pp3pp1/1npbb3/3p3p/3P4/2PB1P2/PPN2KPP/R1B4R w kq - 0 19,5,3,h2h4,658,0.001,0.005225799977779388,5,Stockfish 19,1,16
+MG09,Carlsen vs. Nepomniachtchi (2021) - After White's 14th move,middlegame,black,r4rk1/pb2qppp/4pn2/1pb1N3/1n6/PP3NP1/1Q2PPBP/R1B2RK1 b - - 0 14,1,3,b4d5,57,0.001,0.00416309991851449,1,Stockfish 19,1,16
+MG09,Carlsen vs. Nepomniachtchi (2021) - After White's 14th move,middlegame,black,r4rk1/pb2qppp/4pn2/1pb1N3/1n6/PP3NP1/1Q2PPBP/R1B2RK1 b - - 0 14,2,3,b4d5,107,0.001,0.004990800051018596,2,Stockfish 19,1,16
+MG09,Carlsen vs. Nepomniachtchi (2021) - After White's 14th move,middlegame,black,r4rk1/pb2qppp/4pn2/1pb1N3/1n6/PP3NP1/1Q2PPBP/R1B2RK1 b - - 0 14,3,3,b4d5,236,0.001,0.00466410000808537,3,Stockfish 19,1,16
+MG09,Carlsen vs. Nepomniachtchi (2021) - After White's 14th move,middlegame,black,r4rk1/pb2qppp/4pn2/1pb1N3/1n6/PP3NP1/1Q2PPBP/R1B2RK1 b - - 0 14,4,3,b4c6,1010,0.001,0.004623000044375658,4,Stockfish 19,1,16
+MG09,Carlsen vs. Nepomniachtchi (2021) - After White's 14th move,middlegame,black,r4rk1/pb2qppp/4pn2/1pb1N3/1n6/PP3NP1/1Q2PPBP/R1B2RK1 b - - 0 14,5,3,b4c6,1602,0.001,0.005534499883651733,5,Stockfish 19,1,16
+MG10,Carlsen vs. Nepomniachtchi (2021) - After Black's 18th move,middlegame,white,r2r2k1/pb2qp1p/1b2pp2/1p6/3n4/PP1N1NP1/1Q2PPBP/2R2RK1 w - - 2 19,1,3,f3d4,55,0.001,0.004234299995005131,1,Stockfish 19,1,16
+MG10,Carlsen vs. Nepomniachtchi (2021) - After Black's 18th move,middlegame,white,r2r2k1/pb2qp1p/1b2pp2/1p6/3n4/PP1N1NP1/1Q2PPBP/2R2RK1 w - - 2 19,2,3,f3d4,118,0.001,0.004342300118878484,2,Stockfish 19,1,16
+MG10,Carlsen vs. Nepomniachtchi (2021) - After Black's 18th move,middlegame,white,r2r2k1/pb2qp1p/1b2pp2/1p6/3n4/PP1N1NP1/1Q2PPBP/2R2RK1 w - - 2 19,3,3,f3d4,174,0.001,0.0048227000515908,3,Stockfish 19,1,16
+MG10,Carlsen vs. Nepomniachtchi (2021) - After Black's 18th move,middlegame,white,r2r2k1/pb2qp1p/1b2pp2/1p6/3n4/PP1N1NP1/1Q2PPBP/2R2RK1 w - - 2 19,4,3,f3d4,237,0.001,0.004458100069314241,4,Stockfish 19,1,16
+MG10,Carlsen vs. Nepomniachtchi (2021) - After Black's 18th move,middlegame,white,r2r2k1/pb2qp1p/1b2pp2/1p6/3n4/PP1N1NP1/1Q2PPBP/2R2RK1 w - - 2 19,5,3,f3d4,303,0.001,0.0047108998987823725,5,Stockfish 19,1,16
+MG11,Nepomniachtchi vs. Ding (2023) - After White's 14th move,middlegame,black,r4rk1/pbq1bppp/2p1pn2/8/7Q/3B1N2/PPP2PPP/R1B2RK1 b - - 9 14,1,3,c6c5,42,0.001,0.004360300023108721,1,Stockfish 19,1,16
+MG11,Nepomniachtchi vs. Ding (2023) - After White's 14th move,middlegame,black,r4rk1/pbq1bppp/2p1pn2/8/7Q/3B1N2/PPP2PPP/R1B2RK1 b - - 9 14,2,3,c6c5,90,0.001,0.004774399800226092,2,Stockfish 19,1,16
+MG11,Nepomniachtchi vs. Ding (2023) - After White's 14th move,middlegame,black,r4rk1/pbq1bppp/2p1pn2/8/7Q/3B1N2/PPP2PPP/R1B2RK1 b - - 9 14,3,3,c6c5,151,0.001,0.004524500109255314,3,Stockfish 19,1,16
+MG11,Nepomniachtchi vs. Ding (2023) - After White's 14th move,middlegame,black,r4rk1/pbq1bppp/2p1pn2/8/7Q/3B1N2/PPP2PPP/R1B2RK1 b - - 9 14,4,3,c6c5,1075,0.001,0.004597000079229474,4,Stockfish 19,1,16
+MG11,Nepomniachtchi vs. Ding (2023) - After White's 14th move,middlegame,black,r4rk1/pbq1bppp/2p1pn2/8/7Q/3B1N2/PPP2PPP/R1B2RK1 b - - 9 14,5,3,c6c5,1190,0.001,0.005155900027602911,5,Stockfish 19,1,16
+MG12,Nepomniachtchi vs. Ding (2023) - After Black's 18th move,middlegame,white,5rk1/pb2bp1p/1q2pnp1/2p1N1B1/3r3Q/3B4/PPP2PPP/4RRK1 w - - 2 19,1,3,f2f4,71,0.001,0.004875600105151534,1,Stockfish 19,1,16
+MG12,Nepomniachtchi vs. Ding (2023) - After Black's 18th move,middlegame,white,5rk1/pb2bp1p/1q2pnp1/2p1N1B1/3r3Q/3B4/PPP2PPP/4RRK1 w - - 2 19,2,3,h4h3,176,0.001,0.004117100033909082,2,Stockfish 19,1,16
+MG12,Nepomniachtchi vs. Ding (2023) - After Black's 18th move,middlegame,white,5rk1/pb2bp1p/1q2pnp1/2p1N1B1/3r3Q/3B4/PPP2PPP/4RRK1 w - - 2 19,3,3,h4h3,1005,0.001,0.004938200116157532,3,Stockfish 19,1,16
+MG12,Nepomniachtchi vs. Ding (2023) - After Black's 18th move,middlegame,white,5rk1/pb2bp1p/1q2pnp1/2p1N1B1/3r3Q/3B4/PPP2PPP/4RRK1 w - - 2 19,4,3,h4h3,1395,0.001,0.004938900005072355,4,Stockfish 19,1,16
+MG12,Nepomniachtchi vs. Ding (2023) - After Black's 18th move,middlegame,white,5rk1/pb2bp1p/1q2pnp1/2p1N1B1/3r3Q/3B4/PPP2PPP/4RRK1 w - - 2 19,5,3,f2f4,2736,0.002,0.0056443000212311745,5,Stockfish 19,1,16
+TA01,Hanging Piece,tactical,white,r6k/pp2r2p/4Rp1Q/3p4/8/1N1P2b1/PqP3PP/7K w - - 0 25,1,3,e6e7,46,0.001,0.0043988998513668776,1,Stockfish 19,1,16
+TA01,Hanging Piece,tactical,white,r6k/pp2r2p/4Rp1Q/3p4/8/1N1P2b1/PqP3PP/7K w - - 0 25,2,3,e6e7,91,0.001,0.0043316001538187265,2,Stockfish 19,1,16
+TA01,Hanging Piece,tactical,white,r6k/pp2r2p/4Rp1Q/3p4/8/1N1P2b1/PqP3PP/7K w - - 0 25,3,3,e6e7,164,0.001,0.004755400121212006,3,Stockfish 19,1,16
+TA01,Hanging Piece,tactical,white,r6k/pp2r2p/4Rp1Q/3p4/8/1N1P2b1/PqP3PP/7K w - - 0 25,4,3,e6e7,326,0.001,0.004393300041556358,4,Stockfish 19,1,16
+TA01,Hanging Piece,tactical,white,r6k/pp2r2p/4Rp1Q/3p4/8/1N1P2b1/PqP3PP/7K w - - 0 25,5,3,e6e7,604,0.001,0.00522859999909997,5,Stockfish 19,1,16
+TA02,Fork - Black,tactical,black,r4rk1/p3ppbp/Pp1q1np1/3PpbB1/2B5/2N2P2/1PPQ2PP/3RR1K1 b - - 0 18,1,3,d6c5,51,0.001,0.004519199952483177,1,Stockfish 19,1,16
+TA02,Fork - Black,tactical,black,r4rk1/p3ppbp/Pp1q1np1/3PpbB1/2B5/2N2P2/1PPQ2PP/3RR1K1 b - - 0 18,2,3,d6c5,204,0.001,0.00533499987795949,2,Stockfish 19,1,16
+TA02,Fork - Black,tactical,black,r4rk1/p3ppbp/Pp1q1np1/3PpbB1/2B5/2N2P2/1PPQ2PP/3RR1K1 b - - 0 18,3,3,d6c5,280,0.001,0.004844799870625138,3,Stockfish 19,1,16
+TA02,Fork - Black,tactical,black,r4rk1/p3ppbp/Pp1q1np1/3PpbB1/2B5/2N2P2/1PPQ2PP/3RR1K1 b - - 0 18,4,3,d6c5,474,0.001,0.004757000133395195,4,Stockfish 19,1,16
+TA02,Fork - Black,tactical,black,r4rk1/p3ppbp/Pp1q1np1/3PpbB1/2B5/2N2P2/1PPQ2PP/3RR1K1 b - - 0 18,5,3,d6c5,630,0.001,0.005194299854338169,5,Stockfish 19,1,16
+TA03,Fork - White,tactical,white,r2qk2r/pp2ppbp/1n1p2p1/3P4/2n5/2NBBP1P/PP3P2/R2QK2R w KQkq - 0 13,1,3,d3c4,59,0.001,0.0041500001680105925,1,Stockfish 19,1,16
+TA03,Fork - White,tactical,white,r2qk2r/pp2ppbp/1n1p2p1/3P4/2n5/2NBBP1P/PP3P2/R2QK2R w KQkq - 0 13,2,3,d3c4,115,0.001,0.00498259998857975,2,Stockfish 19,1,16
+TA03,Fork - White,tactical,white,r2qk2r/pp2ppbp/1n1p2p1/3P4/2n5/2NBBP1P/PP3P2/R2QK2R w KQkq - 0 13,3,3,d3c4,174,0.001,0.004802400013431907,3,Stockfish 19,1,16
+TA03,Fork - White,tactical,white,r2qk2r/pp2ppbp/1n1p2p1/3P4/2n5/2NBBP1P/PP3P2/R2QK2R w KQkq - 0 13,4,3,d3c4,258,0.001,0.0042508000042289495,4,Stockfish 19,1,16
+TA03,Fork - White,tactical,white,r2qk2r/pp2ppbp/1n1p2p1/3P4/2n5/2NBBP1P/PP3P2/R2QK2R w KQkq - 0 13,5,3,d3c4,372,0.001,0.0044738000724464655,5,Stockfish 19,1,16
+TA04,Hanging Piece - Black,tactical,black,3r3r/pQNk1ppp/1qnR1n2/1B6/8/8/PPP3PP/5R1K b - - 0 19,1,3,d7d6,10,0.001,0.004247599979862571,1,Stockfish 19,1,16
+TA04,Hanging Piece - Black,tactical,black,3r3r/pQNk1ppp/1qnR1n2/1B6/8/8/PPP3PP/5R1K b - - 0 19,2,3,d7d6,32,0.001,0.004647599998861551,2,Stockfish 19,1,16
+TA04,Hanging Piece - Black,tactical,black,3r3r/pQNk1ppp/1qnR1n2/1B6/8/8/PPP3PP/5R1K b - - 0 19,3,3,d7d6,58,0.001,0.004000899847596884,3,Stockfish 19,1,16
+TA04,Hanging Piece - Black,tactical,black,3r3r/pQNk1ppp/1qnR1n2/1B6/8/8/PPP3PP/5R1K b - - 0 19,4,3,d7d6,133,0.001,0.004355400102213025,4,Stockfish 19,1,16
+TA04,Hanging Piece - Black,tactical,black,3r3r/pQNk1ppp/1qnR1n2/1B6/8/8/PPP3PP/5R1K b - - 0 19,5,3,d7d6,293,0.001,0.00438519986346364,5,Stockfish 19,1,16
+TA05,Discovered Attack and Sacrifice,tactical,white,2r2rk1/pbq1bppp/8/8/2p1N3/P1Bn2P1/2Q2PBP/1R3RK1 w - - 4 24,1,3,b1b7,104,0.001,0.00423289998434484,1,Stockfish 19,1,16
+TA05,Discovered Attack and Sacrifice,tactical,white,2r2rk1/pbq1bppp/8/8/2p1N3/P1Bn2P1/2Q2PBP/1R3RK1 w - - 4 24,2,3,b1b7,154,0.001,0.004171700216829777,2,Stockfish 19,1,16
+TA05,Discovered Attack and Sacrifice,tactical,white,2r2rk1/pbq1bppp/8/8/2p1N3/P1Bn2P1/2Q2PBP/1R3RK1 w - - 4 24,3,3,b1b7,611,0.001,0.0047553000040352345,3,Stockfish 19,1,16
+TA05,Discovered Attack and Sacrifice,tactical,white,2r2rk1/pbq1bppp/8/8/2p1N3/P1Bn2P1/2Q2PBP/1R3RK1 w - - 4 24,4,3,e4f6,1148,0.001,0.00471429992467165,4,Stockfish 19,1,16
+TA05,Discovered Attack and Sacrifice,tactical,white,2r2rk1/pbq1bppp/8/8/2p1N3/P1Bn2P1/2Q2PBP/1R3RK1 w - - 4 24,5,3,e4f6,1226,0.001,0.00440480001270771,5,Stockfish 19,1,16
+TA06,Interference and Kingside Attack,tactical,black,5rk1/p5p1/3bRr1p/1Pp4q/3p4/1P1Q1N2/P4PPP/4R1K1 b - - 0 22,1,3,f6f3,84,0.001,0.0042819001246243715,1,Stockfish 19,1,16
+TA06,Interference and Kingside Attack,tactical,black,5rk1/p5p1/3bRr1p/1Pp4q/3p4/1P1Q1N2/P4PPP/4R1K1 b - - 0 22,2,3,f6f3,137,0.001,0.004045899957418442,2,Stockfish 19,1,16
+TA06,Interference and Kingside Attack,tactical,black,5rk1/p5p1/3bRr1p/1Pp4q/3p4/1P1Q1N2/P4PPP/4R1K1 b - - 0 22,3,3,f6f3,183,0.001,0.004561899928376079,3,Stockfish 19,1,16
+TA06,Interference and Kingside Attack,tactical,black,5rk1/p5p1/3bRr1p/1Pp4q/3p4/1P1Q1N2/P4PPP/4R1K1 b - - 0 22,4,3,f6f3,327,0.001,0.00432329997420311,4,Stockfish 19,1,16
+TA06,Interference and Kingside Attack,tactical,black,5rk1/p5p1/3bRr1p/1Pp4q/3p4/1P1Q1N2/P4PPP/4R1K1 b - - 0 22,5,3,f6f3,414,0.001,0.0049576000310480595,5,Stockfish 19,1,16
+TA07,Deflection and Sacrifice,tactical,white,2r3k1/2r4p/4p1p1/1p1q1pP1/p2P1P1Q/P6R/4bB2/2R3K1 w - - 6 35,1,3,h4h7,52,0.001,0.004140400094911456,1,Stockfish 19,1,16
+TA07,Deflection and Sacrifice,tactical,white,2r3k1/2r4p/4p1p1/1p1q1pP1/p2P1P1Q/P6R/4bB2/2R3K1 w - - 6 35,2,3,h4h7,124,0.001,0.004581700079143047,2,Stockfish 19,1,16
+TA07,Deflection and Sacrifice,tactical,white,2r3k1/2r4p/4p1p1/1p1q1pP1/p2P1P1Q/P6R/4bB2/2R3K1 w - - 6 35,3,3,h4h7,289,0.001,0.004689299967139959,3,Stockfish 19,1,16
+TA07,Deflection and Sacrifice,tactical,white,2r3k1/2r4p/4p1p1/1p1q1pP1/p2P1P1Q/P6R/4bB2/2R3K1 w - - 6 35,4,3,h4h7,408,0.001,0.004181100055575371,4,Stockfish 19,1,16
+TA07,Deflection and Sacrifice,tactical,white,2r3k1/2r4p/4p1p1/1p1q1pP1/p2P1P1Q/P6R/4bB2/2R3K1 w - - 6 35,5,3,h4h7,478,0.001,0.0046900000888854265,5,Stockfish 19,1,16
+TA08,Tactical Capture Sequence,tactical,black,r4rk1/pp2Bppp/2n1b3/q1pp4/8/P1Q2NP1/1PP1PP1P/2KR3R b - - 1 15,1,3,a5c3,59,0.001,0.004035699879750609,1,Stockfish 19,1,16
+TA08,Tactical Capture Sequence,tactical,black,r4rk1/pp2Bppp/2n1b3/q1pp4/8/P1Q2NP1/1PP1PP1P/2KR3R b - - 1 15,2,3,a5c3,110,0.001,0.0045853001065552235,2,Stockfish 19,1,16
+TA08,Tactical Capture Sequence,tactical,black,r4rk1/pp2Bppp/2n1b3/q1pp4/8/P1Q2NP1/1PP1PP1P/2KR3R b - - 1 15,3,3,a5c3,171,0.001,0.003893899964168668,3,Stockfish 19,1,16
+TA08,Tactical Capture Sequence,tactical,black,r4rk1/pp2Bppp/2n1b3/q1pp4/8/P1Q2NP1/1PP1PP1P/2KR3R b - - 1 15,4,3,a5c3,252,0.001,0.004187500104308128,4,Stockfish 19,1,16
+TA08,Tactical Capture Sequence,tactical,black,r4rk1/pp2Bppp/2n1b3/q1pp4/8/P1Q2NP1/1PP1PP1P/2KR3R b - - 1 15,5,3,a5c3,355,0.001,0.004214300075545907,5,Stockfish 19,1,16
+EG01,Pawn Endgame - White,endgame,white,8/6p1/8/8/4P2k/5KpP/8/8 w - - 4 47,1,3,f3g2,7,0.001,0.004305399954319,1,Stockfish 19,1,16
+EG01,Pawn Endgame - White,endgame,white,8/6p1/8/8/4P2k/5KpP/8/8 w - - 4 47,2,3,f3g2,34,0.001,0.0038647002074867487,2,Stockfish 19,1,16
+EG01,Pawn Endgame - White,endgame,white,8/6p1/8/8/4P2k/5KpP/8/8 w - - 4 47,3,3,f3g2,72,0.001,0.00410389993339777,3,Stockfish 19,1,16
+EG01,Pawn Endgame - White,endgame,white,8/6p1/8/8/4P2k/5KpP/8/8 w - - 4 47,4,3,f3g2,111,0.001,0.004002900095656514,4,Stockfish 19,1,16
+EG01,Pawn Endgame - White,endgame,white,8/6p1/8/8/4P2k/5KpP/8/8 w - - 4 47,5,3,f3g2,171,0.001,0.004220000002533197,5,Stockfish 19,1,16
+EG02,Pawn Endgame - Black,endgame,black,8/2p5/8/2pPk2p/8/3K3P/6P1/8 b - - 2 42,1,3,h5h4,9,0.001,0.003752700053155422,1,Stockfish 19,1,16
+EG02,Pawn Endgame - Black,endgame,black,8/2p5/8/2pPk2p/8/3K3P/6P1/8 b - - 2 42,2,3,h5h4,190,0.001,0.003939500078558922,2,Stockfish 19,1,16
+EG02,Pawn Endgame - Black,endgame,black,8/2p5/8/2pPk2p/8/3K3P/6P1/8 b - - 2 42,3,3,h5h4,234,0.001,0.003987800097092986,3,Stockfish 19,1,16
+EG02,Pawn Endgame - Black,endgame,black,8/2p5/8/2pPk2p/8/3K3P/6P1/8 b - - 2 42,4,3,e5d5,658,0.001,0.004673399962484837,4,Stockfish 19,1,16
+EG02,Pawn Endgame - Black,endgame,black,8/2p5/8/2pPk2p/8/3K3P/6P1/8 b - - 2 42,5,3,h5h4,925,0.001,0.00401980010792613,5,Stockfish 19,1,16
+EG03,Rook Endgame - White,endgame,white,8/5k2/4R2p/p7/5rPK/8/7P/8 w - - 3 43,1,3,e6h6,21,0.001,0.00417970004491508,1,Stockfish 19,1,16
+EG03,Rook Endgame - White,endgame,white,8/5k2/4R2p/p7/5rPK/8/7P/8 w - - 3 43,2,3,e6h6,48,0.001,0.0038614999502897263,2,Stockfish 19,1,16
+EG03,Rook Endgame - White,endgame,white,8/5k2/4R2p/p7/5rPK/8/7P/8 w - - 3 43,3,3,e6h6,98,0.001,0.004298600135371089,3,Stockfish 19,1,16
+EG03,Rook Endgame - White,endgame,white,8/5k2/4R2p/p7/5rPK/8/7P/8 w - - 3 43,4,3,e6h6,227,0.001,0.0042143999598920345,4,Stockfish 19,1,16
+EG03,Rook Endgame - White,endgame,white,8/5k2/4R2p/p7/5rPK/8/7P/8 w - - 3 43,5,3,e6h6,321,0.001,0.0048720999620854855,5,Stockfish 19,1,16
+EG04,Rook Endgame - Black,endgame,black,8/8/1p6/k7/P7/1KR4r/8/8 b - - 27 64,1,3,h3c3,21,0.001,0.004008400021120906,1,Stockfish 19,1,16
+EG04,Rook Endgame - Black,endgame,black,8/8/1p6/k7/P7/1KR4r/8/8 b - - 27 64,2,3,h3c3,73,0.001,0.004485199926421046,2,Stockfish 19,1,16
+EG04,Rook Endgame - Black,endgame,black,8/8/1p6/k7/P7/1KR4r/8/8 b - - 27 64,3,3,h3c3,100,0.001,0.0040027000941336155,3,Stockfish 19,1,16
+EG04,Rook Endgame - Black,endgame,black,8/8/1p6/k7/P7/1KR4r/8/8 b - - 27 64,4,3,h3c3,126,0.001,0.004207199905067682,4,Stockfish 19,1,16
+EG04,Rook Endgame - Black,endgame,black,8/8/1p6/k7/P7/1KR4r/8/8 b - - 27 64,5,3,h3c3,179,0.001,0.004313700133934617,5,Stockfish 19,1,16
+EG05,Queen Endgame - White,endgame,white,8/6pk/7p/2pq4/3p4/5PP1/P3QK1P/8 w - - 2 41,1,3,e2e4,33,0.001,0.00426850002259016,1,Stockfish 19,1,16
+EG05,Queen Endgame - White,endgame,white,8/6pk/7p/2pq4/3p4/5PP1/P3QK1P/8 w - - 2 41,2,3,e2e4,73,0.001,0.004110799869522452,2,Stockfish 19,1,16
+EG05,Queen Endgame - White,endgame,white,8/6pk/7p/2pq4/3p4/5PP1/P3QK1P/8 w - - 2 41,3,3,e2e4,116,0.001,0.004251400008797646,3,Stockfish 19,1,16
+EG05,Queen Endgame - White,endgame,white,8/6pk/7p/2pq4/3p4/5PP1/P3QK1P/8 w - - 2 41,4,3,e2e4,180,0.001,0.004601799882948399,4,Stockfish 19,1,16
+EG05,Queen Endgame - White,endgame,white,8/6pk/7p/2pq4/3p4/5PP1/P3QK1P/8 w - - 2 41,5,3,e2e4,270,0.001,0.0042801001109182835,5,Stockfish 19,1,16
+EG06,Queen Endgame - Black,endgame,black,8/1p5k/p3p1q1/3pP3/2p3PQ/2P5/PP6/2K5 b - - 4 33,1,3,g6h6,11,0.001,0.004264000104740262,1,Stockfish 19,1,16
+EG06,Queen Endgame - Black,endgame,black,8/1p5k/p3p1q1/3pP3/2p3PQ/2P5/PP6/2K5 b - - 4 33,2,3,g6h6,28,0.001,0.004151300061494112,2,Stockfish 19,1,16
+EG06,Queen Endgame - Black,endgame,black,8/1p5k/p3p1q1/3pP3/2p3PQ/2P5/PP6/2K5 b - - 4 33,3,3,g6h6,40,0.001,0.00439640018157661,3,Stockfish 19,1,16
+EG06,Queen Endgame - Black,endgame,black,8/1p5k/p3p1q1/3pP3/2p3PQ/2P5/PP6/2K5 b - - 4 33,4,3,g6h6,86,0.001,0.004171599866822362,4,Stockfish 19,1,16
+EG06,Queen Endgame - Black,endgame,black,8/1p5k/p3p1q1/3pP3/2p3PQ/2P5/PP6/2K5 b - - 4 33,5,3,g6h6,163,0.001,0.004949100082740188,5,Stockfish 19,1,16
+EG07,Knight Endgame - White,endgame,white,8/2p5/pp1p4/P2Pk2p/1PP1p2P/2n1K2P/3N4/8 w - - 0 46,1,3,b4b5,16,0.001,0.003954400075599551,1,Stockfish 19,1,16
+EG07,Knight Endgame - White,endgame,white,8/2p5/pp1p4/P2Pk2p/1PP1p2P/2n1K2P/3N4/8 w - - 0 46,2,3,b4b5,33,0.001,0.004280699882656336,2,Stockfish 19,1,16
+EG07,Knight Endgame - White,endgame,white,8/2p5/pp1p4/P2Pk2p/1PP1p2P/2n1K2P/3N4/8 w - - 0 46,3,3,b4b5,67,0.001,0.003830899950116873,3,Stockfish 19,1,16
+EG07,Knight Endgame - White,endgame,white,8/2p5/pp1p4/P2Pk2p/1PP1p2P/2n1K2P/3N4/8 w - - 0 46,4,3,b4b5,142,0.001,0.00423989980481565,4,Stockfish 19,1,16
+EG07,Knight Endgame - White,endgame,white,8/2p5/pp1p4/P2Pk2p/1PP1p2P/2n1K2P/3N4/8 w - - 0 46,5,3,b4b5,391,0.001,0.00438519986346364,5,Stockfish 19,1,16
+EG08,Bishop Endgame - Black,endgame,black,5k2/4bB2/4P3/2p2P2/2b5/8/p7/B6K b - - 5 48,1,3,e7g5,19,0.001,0.004231099970638752,1,Stockfish 19,1,16
+EG08,Bishop Endgame - Black,endgame,black,5k2/4bB2/4P3/2p2P2/2b5/8/p7/B6K b - - 5 48,2,3,e7g5,427,0.001,0.004481199895963073,2,Stockfish 19,1,16
+EG08,Bishop Endgame - Black,endgame,black,5k2/4bB2/4P3/2p2P2/2b5/8/p7/B6K b - - 5 48,3,3,c4d5,842,0.001,0.004870800068601966,3,Stockfish 19,1,16
+EG08,Bishop Endgame - Black,endgame,black,5k2/4bB2/4P3/2p2P2/2b5/8/p7/B6K b - - 5 48,4,3,e7g5,974,0.001,0.005144899943843484,4,Stockfish 19,1,16
+EG08,Bishop Endgame - Black,endgame,black,5k2/4bB2/4P3/2p2P2/2b5/8/p7/B6K b - - 5 48,5,3,e7g5,1139,0.001,0.005112100159749389,5,Stockfish 19,1,16
+MT01,Mate in One - White,mate,white,6k1/p1p3pp/4N3/1p6/2q1r1n1/2B5/PP4PP/3R1R1K w - - 0 29,1,3,d1d8,44,0.001,0.004821799928322434,1,Stockfish 19,1,16
+MT01,Mate in One - White,mate,white,6k1/p1p3pp/4N3/1p6/2q1r1n1/2B5/PP4PP/3R1R1K w - - 0 29,2,3,d1d8,88,0.001,0.004257500171661377,2,Stockfish 19,1,16
+MT01,Mate in One - White,mate,white,6k1/p1p3pp/4N3/1p6/2q1r1n1/2B5/PP4PP/3R1R1K w - - 0 29,3,3,d1d8,132,0.001,0.004782000090926886,3,Stockfish 19,1,16
+MT01,Mate in One - White,mate,white,6k1/p1p3pp/4N3/1p6/2q1r1n1/2B5/PP4PP/3R1R1K w - - 0 29,4,3,d1d8,176,0.001,0.004494300112128258,4,Stockfish 19,1,16
+MT01,Mate in One - White,mate,white,6k1/p1p3pp/4N3/1p6/2q1r1n1/2B5/PP4PP/3R1R1K w - - 0 29,5,3,d1d8,220,0.001,0.004385299980640411,5,Stockfish 19,1,16
+MT02,Mate in One - Black,mate,black,r4rk1/pp3ppp/8/2bqp2Q/3N4/P2Bn2P/1PPN1P2/R1B2RK1 b - - 0 15,1,3,d5g2,77,0.001,0.005491399904713035,1,Stockfish 19,1,16
+MT02,Mate in One - Black,mate,black,r4rk1/pp3ppp/8/2bqp2Q/3N4/P2Bn2P/1PPN1P2/R1B2RK1 b - - 0 15,2,3,d5g2,123,0.001,0.004318299936130643,2,Stockfish 19,1,16
+MT02,Mate in One - Black,mate,black,r4rk1/pp3ppp/8/2bqp2Q/3N4/P2Bn2P/1PPN1P2/R1B2RK1 b - - 0 15,3,3,d5g2,169,0.001,0.0049946000799536705,3,Stockfish 19,1,16
+MT02,Mate in One - Black,mate,black,r4rk1/pp3ppp/8/2bqp2Q/3N4/P2Bn2P/1PPN1P2/R1B2RK1 b - - 0 15,4,3,d5g2,215,0.001,0.004267099779099226,4,Stockfish 19,1,16
+MT02,Mate in One - Black,mate,black,r4rk1/pp3ppp/8/2bqp2Q/3N4/P2Bn2P/1PPN1P2/R1B2RK1 b - - 0 15,5,3,d5g2,261,0.001,0.004965500207617879,5,Stockfish 19,1,16
+MT03,Back-Rank Mate in Two - White,mate,white,6k1/5ppp/r1p5/p1n1rP2/8/2P2N1P/2P3P1/3R2K1 w - - 0 22,1,3,d1d8,33,0.001,0.004870000062510371,1,Stockfish 19,1,16
+MT03,Back-Rank Mate in Two - White,mate,white,6k1/5ppp/r1p5/p1n1rP2/8/2P2N1P/2P3P1/3R2K1 w - - 0 22,2,3,d1d8,92,0.001,0.004325499990954995,2,Stockfish 19,1,16
+MT03,Back-Rank Mate in Two - White,mate,white,6k1/5ppp/r1p5/p1n1rP2/8/2P2N1P/2P3P1/3R2K1 w - - 0 22,3,3,d1d8,146,0.001,0.004792700055986643,3,Stockfish 19,1,16
+MT03,Back-Rank Mate in Two - White,mate,white,6k1/5ppp/r1p5/p1n1rP2/8/2P2N1P/2P3P1/3R2K1 w - - 0 22,4,3,d1d8,192,0.001,0.004459799965843558,4,Stockfish 19,1,16
+MT03,Back-Rank Mate in Two - White,mate,white,6k1/5ppp/r1p5/p1n1rP2/8/2P2N1P/2P3P1/3R2K1 w - - 0 22,5,3,d1d8,236,0.001,0.004581599961966276,5,Stockfish 19,1,16
+MT04,Opera Mate in Two - Black,mate,black,4r3/1k6/pp3P2/1b5p/3R1p2/P1R2P2/1P4PP/6K1 b - - 0 35,1,3,e8e1,29,0.001,0.00430999998934567,1,Stockfish 19,1,16
+MT04,Opera Mate in Two - Black,mate,black,4r3/1k6/pp3P2/1b5p/3R1p2/P1R2P2/1P4PP/6K1 b - - 0 35,2,3,e8e1,56,0.001,0.004823900060728192,2,Stockfish 19,1,16
+MT04,Opera Mate in Two - Black,mate,black,4r3/1k6/pp3P2/1b5p/3R1p2/P1R2P2/1P4PP/6K1 b - - 0 35,3,3,e8e1,113,0.001,0.004709000000730157,3,Stockfish 19,1,16
+MT04,Opera Mate in Two - Black,mate,black,4r3/1k6/pp3P2/1b5p/3R1p2/P1R2P2/1P4PP/6K1 b - - 0 35,4,3,e8e1,160,0.001,0.005121999885886908,4,Stockfish 19,1,16
+MT04,Opera Mate in Two - Black,mate,black,4r3/1k6/pp3P2/1b5p/3R1p2/P1R2P2/1P4PP/6K1 b - - 0 35,5,3,e8e1,200,0.001,0.0050021999049931765,5,Stockfish 19,1,16
